@@ -8,23 +8,23 @@
   <meta name="keywords" content="מחולל Schema, JSON-LD, נתונים מובנים, Schema.org בעברית, LocalBusiness schema, FAQ schema, SEO טכני">
   <meta name="author" content="Maor Cohen — MC Digital">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <link rel="canonical" href="https://mcmaorcohen851.github.io/mc-digital/schema-generator.html">
+  <link rel="canonical" href="https://mc-digital-iota.vercel.app/schema-generator.html">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="he_IL">
   <meta property="og:site_name" content="MC Digital">
   <meta property="og:title" content="מחולל Schema (JSON-LD) לעסקים בישראל — חינם, בעברית">
   <meta property="og:description" content="יוצרים קוד נתונים מובנים לעסק מקומי בדקה: LocalBusiness, שירות, FAQ ופירורי לחם. פלט מוכן להעתקה.">
-  <meta property="og:url" content="https://mcmaorcohen851.github.io/mc-digital/schema-generator.html">
-  <meta property="og:image" content="https://mcmaorcohen851.github.io/mc-digital/assets/img/og-cover.png">
+  <meta property="og:url" content="https://mc-digital-iota.vercel.app/schema-generator.html">
+  <meta property="og:image" content="https://mc-digital-iota.vercel.app/assets/img/og-cover.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="מחולל Schema לעסקים בישראל — בעברית">
   <meta name="twitter:description" content="LocalBusiness, שירות, FAQ ופירורי לחם — פלט JSON-LD מוכן להעתקה.">
-  <meta name="twitter:image" content="https://mcmaorcohen851.github.io/mc-digital/assets/img/og-cover.png">
+  <meta name="twitter:image" content="https://mc-digital-iota.vercel.app/assets/img/og-cover.png">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/fx.css">
   <script src="assets/js/analytics.js"></script>
@@ -35,18 +35,18 @@
       {
         "@type": "WebApplication",
         "name": "מחולל Schema (JSON-LD) לעסקים בישראל",
-        "url": "https://mcmaorcohen851.github.io/mc-digital/schema-generator.html",
+        "url": "https://mc-digital-iota.vercel.app/schema-generator.html",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Web",
         "inLanguage": "he",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "ILS" },
-        "publisher": { "@id": "https://mcmaorcohen851.github.io/mc-digital/#business" }
+        "publisher": { "@id": "https://mc-digital-iota.vercel.app/#business" }
       },
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "בית", "item": "https://mcmaorcohen851.github.io/mc-digital/" },
-          { "@type": "ListItem", "position": 2, "name": "מחולל Schema", "item": "https://mcmaorcohen851.github.io/mc-digital/schema-generator.html" }
+          { "@type": "ListItem", "position": 1, "name": "בית", "item": "https://mc-digital-iota.vercel.app/" },
+          { "@type": "ListItem", "position": 2, "name": "מחולל Schema", "item": "https://mc-digital-iota.vercel.app/schema-generator.html" }
         ]
       }
     ]
@@ -61,7 +61,7 @@
     .fld { margin-bottom: .9rem; }
     .fld label { display: block; font-size: .85rem; font-weight: 700; margin-bottom: .35rem; color: var(--text); }
     .fld input, .fld select, .fld textarea {
-      width: 100%; background: #0c0a18; border: 1px solid var(--border); border-radius: 10px;
+      width: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
       padding: .6rem .75rem; color: var(--text); font: inherit; font-size: .92rem;
     }
     .fld input:focus, .fld select:focus, .fld textarea:focus { outline: 2px solid var(--cyan); outline-offset: 1px; }
@@ -77,11 +77,11 @@
     .btn-mini { background: transparent; border: 1px solid var(--border); color: var(--text); border-radius: 8px; padding: .35rem .7rem; font: inherit; font-size: .82rem; font-weight: 700; cursor: pointer; }
     .btn-mini:hover { border-color: var(--cyan); color: var(--cyan); }
     .btn-rm { position: absolute; inset-inline-end: .5rem; inset-block-start: .5rem; }
-    .out-box { background: #0c0a18; border: 1px solid var(--border); border-radius: 12px; padding: 1rem; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .78rem; line-height: 1.55; color: #d6f5ff; white-space: pre-wrap; word-break: break-word; max-height: 460px; overflow: auto; direction: ltr; text-align: left; }
+    .out-box { background: #15130f; border: 1px solid var(--border); border-radius: 12px; padding: 1rem; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .78rem; line-height: 1.55; color: #d6f5ff; white-space: pre-wrap; word-break: break-word; max-height: 460px; overflow: auto; direction: ltr; text-align: left; }
     .out-actions { display: flex; gap: .6rem; margin-top: .8rem; flex-wrap: wrap; }
     .copied { color: var(--cyan); font-weight: 700; font-size: .85rem; align-self: center; }
     .steps { counter-reset: s; margin: 0; padding: 0; list-style: none; }
-    .steps li { counter-increment: s; padding-inline-start: 2rem; position: relative; margin-bottom: .5rem; color: #cbc9e2; }
+    .steps li { counter-increment: s; padding-inline-start: 2rem; position: relative; margin-bottom: .5rem; color: var(--muted); }
     .steps li::before { content: counter(s); position: absolute; inset-inline-start: 0; top: 0; width: 1.4rem; height: 1.4rem; background: var(--grad); color: #08060f; border-radius: 50%; display: grid; place-items: center; font-size: .78rem; font-weight: 900; }
   </style>
 </head>
@@ -90,7 +90,7 @@
 
   <header class="site-header">
     <nav class="nav wrap" aria-label="ניווט ראשי">
-      <a href="index.html" class="logo"><span class="dot"></span>MC&nbsp;<b class="g">Digital</b></a>
+      <a href="index.html" class="logo"><img class="logo-mark" src="assets/img/logo-mark.svg" alt="" width="27" height="30">MC&nbsp;<b class="g">Digital</b></a>
       <button class="nav-toggle" aria-label="פתיחת תפריט" aria-expanded="false">☰</button>
       <div class="nav-links">
         <a href="index.html">בית</a>
@@ -149,7 +149,7 @@
                 </div>
                 <div class="fld">
                   <label for="bizUrl">כתובת האתר *</label>
-                  <input id="bizUrl" type="url" value="https://mcmaorcohen851.github.io/mc-digital/" required>
+                  <input id="bizUrl" type="url" value="https://mc-digital-iota.vercel.app/" required>
                 </div>
                 <div class="row2">
                   <div class="fld">
@@ -163,7 +163,7 @@
                 </div>
                 <div class="fld">
                   <label for="bizImage">קישור ללוגו / תמונה (URL)</label>
-                  <input id="bizImage" type="url" value="https://mcmaorcohen851.github.io/mc-digital/assets/img/og-cover.png">
+                  <input id="bizImage" type="url" value="https://mc-digital-iota.vercel.app/assets/img/og-cover.png">
                 </div>
 
                 <div class="toggle-line">
@@ -271,7 +271,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <a href="index.html" class="logo"><span class="dot"></span>MC&nbsp;<b class="g">Digital</b></a>
+      <a href="index.html" class="logo"><img class="logo-mark" src="assets/img/logo-mark.svg" alt="" width="27" height="30"><span class="logo-txt"><span>MC&nbsp;<b class="g">Digital</b></span><small>סטודיו דיגיטלי · בניית אתרים · אפליקציות · AI · פיצוח עסקים</small></span></a>
       <nav class="footer-links" aria-label="קישורי פוטר">
         <a href="bniyat-atarim-le-asakim.html">בניית אתרים לעסקים</a>
         <a href="automatziot-ai-le-asakim.html">אוטומציה ובוטים לעסקים</a>

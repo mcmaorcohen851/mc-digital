@@ -21,7 +21,7 @@
     setTimeout(function () {
       document.documentElement.classList.remove("fx-loading");
       document.documentElement.classList.add("fx-ready");
-    }, reduced ? 0 : 450);
+    }, 0);
   });
   // ביטחון: גם אם load מתעכב
   setTimeout(function () {
@@ -107,111 +107,321 @@
    * ======================================================= */
   var PROJECTS = [
     {
-      id: "safenet", featured: true,
+      id: "funky-music", size: "xl", isNew: true, home: true,
+      name: "פאנקי מיוזיק — אתר לבית ספר למוזיקה",
+      cat: "web", catLabel: "אתר תדמית",
+      desc: "הירו מונפש עם תווים שזורמים לקצב, מסלולי לימוד לפי כלי וגיל, וקביעת שיעור ניסיון בלחיצה אחת. מהיר, נגיש ומוכן להעברה לוורדפרס.",
+      img: "assets/img/new/funky-music.jpg", device: "assets/img/new/funky-music-mobile.jpg",
+      alt: "אתר פאנקי מיוזיק — עמוד הבית עם הכותרת 'שיעור אחד. בלי התחייבות.'"
+    },
+    {
+      id: "ross365", size: "tall", isNew: true, home: true,
+      name: "רוס 365 — סדרת מודעות לבית חכם",
+      cat: "ads", catLabel: "קמפיינים",
+      desc: "שלוש מודעות לפייסבוק ואינסטגרם לחברת שירות לבית חכם — מחיר, סקרנות ושירות. כל מודעה בודקת זווית אחרת מול אותו קהל.",
+      fan: ["assets/img/new/ross365-ad-1.jpg", "assets/img/new/ross365-ad-2.jpg", "assets/img/new/ross365-ad-3.jpg"],
+      bg: "#0b1a3a",
+      alt: "שלוש מודעות של רוס 365 בפריסת מניפה"
+    },
+    {
+      id: "elbox", size: "wide", isNew: true, home: true,
+      name: "ELBOX — אתר למפעל כבלים ורתמות חשמל",
+      cat: "web", catLabel: "אתרי תדמית",
+      desc: "אתר תעשייתי דו-לשוני עם וידאו קולנועי, קטלוג מוצרים ומחולל \"בנו כבל\" שמייצר בקשה להצעת מחיר. עיצוב נקי שמדבר לקניינים ומהנדסים.",
+      img: "assets/img/new/elbox.jpg",
+      alt: "עמוד הבית של ELBOX — כבל חשמל בתקריב לצד כותרת כחולה"
+    },
+    {
+      id: "dayaril", size: "wide", isNew: true, home: true,
+      name: "עמודי בעלי מקצוע למועדון דיירים",
+      cat: "web", catLabel: "עיצוב UI",
+      desc: "כרטיס אישי לכל בעל מקצוע עם דירוג, ביקורות וכפתורי וואטסאפ וחיוג, ועמוד קטגוריה עם סינון. מתוכנן קודם כל למובייל.",
+      img: "assets/img/new/dayaril-pro.jpg",
+      alt: "שלושה מסכי מובייל של עמודי בעלי מקצוע עם כרטיסי דירוג"
+    },
+    {
+      id: "safenet", size: "wide", home: true,
       name: "SafeNet IL — אפליקציית הגנת ילדים ברשת",
       cat: "apps", catLabel: "אפליקציות",
-      desc: "אפליקציה מלאה להורים: ניטור חכם של 40+ אפליקציות מסרים בטלפון הילד, זיהוי בריונות ואיומים בזמן אמת עם AI, והתראות מיידיות לנייד ההורה.",
-      tech: ["React", "Capacitor", "Supabase", "Gemini AI", "Android"],
-      img: "assets/img/projects/safenet.svg",
+      desc: "ניטור חכם של 40+ אפליקציות מסרים בטלפון הילד, זיהוי בריונות ואיומים בזמן אמת עם AI, והתראות מיידיות להורה.",
+      img: "assets/img/projects/safenet.svg", bg: "#0c0a18",
       alt: "אפליקציית SafeNet IL — מסך ניטור הודעות עם התראות AI"
     },
     {
-      id: "shai-sabag",
-      name: "שי סבג — חנות מדבקות ועיטוף לרכב",
-      cat: "web", catLabel: "חנויות אונליין",
-      desc: "קטלוג אונליין מלא למדבקות רכב בהתאמה אישית: מאות מוצרים, סינון לפי דגם רכב, עגלת קניות והכנה מלאה למעבר ל-WooCommerce.",
-      tech: ["HTML/CSS/JS", "WooCommerce", "SEO"],
-      img: "assets/img/projects/shai-sabag-live.jpg",
-      alt: "חנות המדבקות של שי סבג — עמוד הבית של הקטלוג",
-      link: "https://shai-sabag-coatings.netlify.app"
-    },
-    {
-      id: "luxora",
-      name: "LUXORA — קטלוג דילים יוקרתי",
-      cat: "web", catLabel: "אתרים",
-      desc: "אתר אפיליאציה עתידני בעיצוב ניאון-זכוכית: קטלוג מוצרים דינמי, עמודי מוצר, ומערכת קישורים חכמה שמייצרת הכנסה מכל הפניה.",
-      tech: ["HTML/CSS/JS", "Affiliate", "SEO"],
-      img: "assets/img/projects/luxora-live.jpg",
-      alt: "אתר LUXORA — קטלוג דילים בעיצוב ניאון עתידני"
-    },
-    {
-      id: "magic-garden",
-      name: "Magic Garden — משחק ילדים ויראלי",
-      cat: "games", catLabel: "משחקים",
-      desc: "משחק אסוף-וגדל קסום לילדים: בקיעת ביצים, גינה מתפתחת, סטריקים יומיים וחנות עם שער הורים — בנוי להתמכרות בריאה ולשיתופים.",
-      tech: ["React", "TypeScript", "PWA", "Capacitor"],
-      img: "assets/img/projects/magic-garden.svg",
-      alt: "משחק Magic Garden — גינה קסומה עם יצורים"
-    },
-    {
-      id: "meta-ads-mcp",
-      name: "Meta Ads MCP — אוטומציית קמפיינים",
-      cat: "auto", catLabel: "אוטומציות / AI",
-      desc: "כלי אוטומציה שמחבר AI ישירות ל-Meta Marketing API: ניהול קמפיינים בפייסבוק ואינסטגרם, משיכת ביצועים ואופטימיזציה — בפקודה אחת.",
-      tech: ["Node.js", "MCP", "Meta API", "Zod"],
-      img: "assets/img/projects/meta-ads-mcp.svg",
-      alt: "Meta Ads MCP — טרמינל ניהול קמפיינים אוטומטי"
-    },
-    {
-      id: "bot-torim",
-      name: "בוט וואטסאפ לקביעת תורים למספרות",
-      cat: "auto", catLabel: "אוטומציה / וואטסאפ",
-      desc: "הלקוחות קובעים תור בוואטסאפ 24/7 והבוט מסנכרן הכול ליומן. תזכורות אוטומטיות, רשימת המתנה שממלאת ביטולים, זיהוי חגים וסגירת יום בלחיצה.",
-      tech: ["WhatsApp Business API", "ניהול יומן", "תזכורות אוטומטיות"],
-      img: "assets/img/bot-torim/calendar-week.jpg",
-      alt: "בוט וואטסאפ לקביעת תורים — יומן ניהול שבועי",
-      link: "bot-torim-lemisparot.html"
-    },
-    {
-      id: "sefer-brachot",
+      id: "sefer-brachot", size: "wide", home: true,
       name: "ספר ברכות דיגיטלי לבר/בת מצווה",
       cat: "web", catLabel: "מוצר דיגיטלי",
-      desc: "האורחים סורקים QR ומשאירים ברכה בווידאו, תמונה או טקסט מהטלפון — בלי אפליקציה. בסוף מתקבל ספר מזכרת דיגיטלי לדפדוף, PDF לוואטסאפ וקבצים להדפסה.",
-      tech: ["QR חכם", "ווידאו מהאורחים", "ספר דיגיטלי אינטראקטיבי"],
+      desc: "האורחים סורקים QR ומשאירים ברכה בווידאו, תמונה או טקסט. בסוף — ספר מזכרת לדפדוף, PDF לוואטסאפ וקבצים להדפסה.",
       img: "assets/img/sefer-brachot/spread-cover.jpg",
       alt: "ספר ברכות דיגיטלי — עמוד פתיחה עם ברכות אורחים",
       link: "sefer-brachot-digitali.html"
     },
     {
-      id: "maarechet-nihul-suita",
+      id: "maarechet-nihul-suita", home: true,
       name: "מערכת ניהול לסוויטת התארגנות",
-      cat: "auto", catLabel: "אוטומציה / ניהול עסק",
-      desc: "יומן חודשי, כרטיס כלה, מקדמות ויתרות, לידים, תבניות וואטסאפ וחתימת הסכם מהטלפון — הכל בעברית, מותאם לנייד, ועובד גם בלי אינטרנט.",
-      tech: ["ניהול יומן", "חתימה דיגיטלית", "תבניות וואטסאפ", "עבודה אופליין"],
+      cat: "auto", catLabel: "מערכת ניהול",
+      desc: "יומן, כרטיס כלה, מקדמות, לידים, תבניות וואטסאפ וחתימת הסכם מהטלפון — הכל בעברית ועובד גם בלי אינטרנט.",
       img: "assets/img/hatzar-hakala/calendar-desktop.jpg",
       alt: "מערכת ניהול לסוויטת התארגנות — יומן חודשי עם אירועים",
       link: "maarechet-nihul-suita.html"
     },
     {
-      id: "moran-dahan",
+      id: "shai-sabag", home: true,
+      name: "שי סבג — חנות מדבקות ועיטוף לרכב",
+      cat: "web", catLabel: "חנות אונליין",
+      desc: "קטלוג מלא למדבקות רכב בהתאמה אישית: מאות מוצרים, סינון לפי דגם, עגלת קניות ותבנית WooCommerce מותאמת.",
+      img: "assets/img/projects/shai-sabag-live.jpg",
+      alt: "חנות המדבקות של שי סבג — עמוד הבית של הקטלוג",
+      link: "https://shai-sabag-coatings.netlify.app"
+    },
+    {
+      id: "bot-torim", size: "wide", home: true,
+      name: "בוט וואטסאפ לקביעת תורים למספרות",
+      cat: "auto", catLabel: "בוט וואטסאפ",
+      desc: "קביעת תור בוואטסאפ 24/7 עם סנכרון ליומן, תזכורות אוטומטיות ורשימת המתנה שממלאת ביטולים.",
+      img: "assets/img/bot-torim/calendar-week.jpg",
+      alt: "בוט וואטסאפ לקביעת תורים — יומן ניהול שבועי",
+      link: "bot-torim-lemisparot.html"
+    },
+    {
+      id: "moran-dahan", size: "wide", home: true,
       name: "מורן דהן — קמפיין תכשיטים + דשבורד",
       cat: "ads", catLabel: "קמפיינים",
-      desc: "ליווי שיווקי מלא למותג תכשיטים: אסטרטגיית מודעות בפייסבוק ואינסטגרם, קריאייטיב בווידאו AI, ודשבורד אנליטיקס מותאם למעקב תוצאות.",
-      tech: ["Meta Ads", "Shopify", "Chart.js", "AI Video"],
+      desc: "אסטרטגיית מודעות בפייסבוק ואינסטגרם, קריאייטיב בווידאו AI ודשבורד אנליטיקס למעקב תוצאות.",
       img: "assets/img/projects/moran-dahan-live.jpg",
       alt: "דשבורד קמפיין מורן דהן — גרפים ומדדי ביצוע"
+    },
+    {
+      id: "luxora",
+      name: "LUXORA — קטלוג דילים יוקרתי",
+      cat: "web", catLabel: "אתר אפיליאציה",
+      desc: "קטלוג מוצרים דינמי, עמודי מוצר ומערכת קישורים חכמה שמייצרת הכנסה מכל הפניה.",
+      img: "assets/img/projects/luxora-live.jpg",
+      alt: "אתר LUXORA — קטלוג דילים"
+    },
+    {
+      id: "magic-garden", size: "wide",
+      name: "Magic Garden — משחק ילדים",
+      cat: "games", catLabel: "משחקים",
+      desc: "משחק אסוף-וגדל: בקיעת ביצים, גינה מתפתחת, סטריקים יומיים וחנות עם שער הורים.",
+      img: "assets/img/projects/magic-garden.svg", bg: "#10241a",
+      alt: "משחק Magic Garden — גינה קסומה עם יצורים"
+    },
+    {
+      id: "meta-ads-mcp", size: "wide",
+      name: "Meta Ads MCP — אוטומציית קמפיינים",
+      cat: "auto", catLabel: "אוטומציה / AI",
+      desc: "כלי שמחבר AI ישירות ל-Meta Marketing API: ניהול קמפיינים, משיכת ביצועים ואופטימיזציה בפקודה אחת.",
+      img: "assets/img/projects/meta-ads-mcp.svg", bg: "#0c0a18",
+      alt: "Meta Ads MCP — טרמינל ניהול קמפיינים"
     }
   ];
 
   var grid = document.getElementById("work-grid");
   if (grid) {
+    var onlyHome = grid.hasAttribute("data-home");
     var html = "";
     PROJECTS.forEach(function (p, i) {
+      if (onlyHome && !p.home) return;
+      var media;
+      if (p.fan) {
+        media = '<div class="m-fan">' + p.fan.map(function (src, k) {
+          return '<img src="' + src + '" alt="' + (k === 0 ? p.alt : "") + '" loading="lazy" width="320" height="400">';
+        }).join("") + "</div>";
+      } else {
+        media = '<img src="' + p.img + '" alt="' + p.alt + '" loading="lazy" width="800" height="500">' +
+          (p.device ? '<div class="m-device"><img src="' + p.device + '" alt="" loading="lazy" width="300" height="650"></div>' : "");
+      }
+      var ext = p.link && /^https?:/.test(p.link);
+      var tag = p.link ? "a" : "article";
+      var attrs = p.link ? ' href="' + p.link + '"' + (ext ? ' target="_blank" rel="noopener"' : "") : "";
       html +=
-        '<article class="work-card reveal' + (p.featured ? " featured" : "") + '" data-cat="' + p.cat + '" style="--i:' + i + '">' +
-          '<div class="work-media">' +
-            '<span class="work-tag">' + p.catLabel + "</span>" +
-            '<img src="' + p.img + '" alt="' + p.alt + '" loading="lazy" width="640" height="400">' +
-          "</div>" +
+        "<" + tag + attrs + ' class="work-card s-' + (p.size || "sm") + '" data-cat="' + p.cat + '" style="--i:' + (i % 6) + '">' +
+          '<div class="work-media"' + (p.bg ? ' style="--m-bg:' + p.bg + '"' : "") + ">" + media + "</div>" +
+          '<span class="work-tag">' + p.catLabel + "</span>" +
+          (p.isNew ? '<span class="work-new">חדש</span>' : "") +
           '<div class="work-body">' +
             "<h3>" + p.name + "</h3>" +
             "<p>" + p.desc + "</p>" +
-            '<div class="chip-row">' + p.tech.map(function (t) { return '<span class="chip">' + t + "</span>"; }).join("") + "</div>" +
-            (p.link ? '<a class="work-link" href="' + p.link + '" target="_blank" rel="noopener">צפייה בהדגמה החיה ←</a>' : "") +
+            (p.link ? '<span class="work-link">' + (ext ? "לאתר החי" : "לעמוד הפרויקט") + " ←</span>" : "") +
           "</div>" +
-        "</article>";
+        "</" + tag + ">";
     });
     grid.innerHTML = html;
+  }
+
+  /* =========================================================
+   * סצנת הפתיחה הקולנועית — גלילה מפצלת את הכותרת ומפוצצת את הקובייה
+   * ======================================================= */
+  var cine = document.querySelector(".cine");
+  if (cine) {
+    var stage = cine.querySelector(".cine-stage");
+    var canvas = cine.querySelector(".cine-sparks");
+    var flash = cine.querySelector(".cine-flash");
+    var ctx = canvas.getContext("2d");
+    var W = 0, H = 0, DPR = Math.min(window.devicePixelRatio || 1, 2);
+    var parts = [], exploded = false, mx = 0, my = 0, smx = 0, smy = 0;
+    var clamp = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
+
+    function size() {
+      W = stage.clientWidth; H = stage.clientHeight;
+      canvas.width = W * DPR; canvas.height = H * DPR; ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    }
+    size(); window.addEventListener("resize", size);
+
+    /* סרט "Core Ignition" — רצף פריימים שמתקדם לפי הגלילה (קנבס, cover) */
+    var film = cine.querySelector(".cine-film"), poster = cine.querySelector(".cine-poster");
+    var fctx = film && film.getContext("2d");
+    var mob = window.matchMedia("(max-width: 760px)").matches;
+    var FN = film ? +(mob ? film.dataset.framesM : film.dataset.framesD) : 0;
+    var fbase = film ? film.dataset.path + (mob ? "m/" : "d/") : "";
+    var frames = new Array(FN), want = 0, lastDrawn = null, fdirty = true;
+    var fsrc = function (i) { return fbase + ("00" + (i + 1)).slice(-3) + ".webp"; };
+    function fsize() {
+      if (!film) return;
+      var d = Math.min(window.devicePixelRatio || 1, 1.5);
+      film.width = Math.round(film.clientWidth * d); film.height = Math.round(film.clientHeight * d); fdirty = true; fdraw();
+    }
+    function fnearest(i) {
+      for (var d = 0; d < FN; d++) {
+        var a = frames[i - d], b = frames[i + d];
+        if (a && a.ok) return a; if (b && b.ok) return b;
+      }
+      return null;
+    }
+    function fdraw() {
+      if (!film || !FN) return;
+      var im = fnearest(Math.round(want * (FN - 1)));
+      if (!im || (im === lastDrawn && !fdirty)) return;
+      var cw = film.width, ch = film.height, sc = Math.max(cw / im.naturalWidth, ch / im.naturalHeight);
+      var dw = im.naturalWidth * sc, dh = im.naturalHeight * sc;
+      fctx.drawImage(im, (cw - dw) / 2, (ch - dh) / 2, dw, dh);
+      lastDrawn = im; fdirty = false;
+    }
+    if (film && !reduced) {
+      // סדר טעינה: פריים ראשון, ואז רזולוציה הולכת ומתעדנת — כדי שהגלילה תעבוד כבר מההתחלה
+      var order = [0], seen = { 0: 1 };
+      [16, 8, 4, 2, 1].forEach(function (st) { for (var i = 0; i < FN; i += st) if (!seen[i]) { seen[i] = 1; order.push(i); } });
+      if (!seen[FN - 1]) order.push(FN - 1);
+      var qi = 0, active = 0;
+      var pump = function () {
+        while (active < 6 && qi < order.length) {
+          (function (i) {
+            var im = new Image(); im.decoding = "async"; active++;
+            im.onload = function () { im.ok = true; active--; if (i === 0) stage.classList.add("film-ready"); fdirty = true; fdraw(); pump(); };
+            im.onerror = function () { active--; pump(); };
+            im.src = fsrc(i); frames[i] = im;
+          })(order[qi++]);
+        }
+      };
+      pump();
+      fsize(); window.addEventListener("resize", fsize);
+    } else if (poster && film) {
+      // תנועה מופחתת: מציגים את הפריים האחרון — הסוכנות המלאה
+      poster.removeAttribute("srcset"); poster.src = fbase + ("00" + FN).slice(-3) + ".webp";
+    }
+
+    function spark(x, y, speed, life, big) {
+      var a = Math.random() * Math.PI * 2, v = speed * (0.3 + Math.random());
+      parts.push({ x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - (big ? 0 : 0.4), life: life, max: life,
+        r: big ? 1.6 + Math.random() * 3.2 : 0.6 + Math.random() * 1.6, hue: 18 + Math.random() * 28 });
+    }
+    function burst() {
+      var n = W < 700 ? 180 : 380;
+      for (var i = 0; i < n; i++) spark(W / 2, H * 0.55, 9 + Math.random() * 10, 60 + Math.random() * 90, Math.random() < 0.25);
+      if (flash && !reduced) { flash.classList.remove("go"); void flash.offsetWidth; flash.classList.add("go"); }
+    }
+
+    var p = 0;
+    function update() {
+      var r = cine.getBoundingClientRect();
+      var total = cine.offsetHeight - window.innerHeight;
+      p = clamp(-r.top / (total || 1), 0, 1);
+      var s = clamp((p - 0.02) / 0.24, 0, 1); s = 1 - Math.pow(1 - s, 3);
+      var boom = clamp((p - 0.3) / 0.04, 0, 1);
+      var q = clamp((p - 0.82) / 0.12, 0, 1);
+      want = clamp(p / 0.8, 0, 1); fdraw();
+      stage.style.setProperty("--p", p.toFixed(4));
+      stage.style.setProperty("--s", s.toFixed(4));
+      stage.style.setProperty("--boom", boom.toFixed(3));
+      stage.style.setProperty("--q", q.toFixed(3));
+      stage.classList.toggle("panel-on", q > 0.5);
+      if (boom > 0.05 && !exploded) { exploded = true; burst(); }
+      if (p < 0.24) exploded = false;
+    }
+    if (!reduced) {
+      window.addEventListener("scroll", update, { passive: true });
+      update();
+      document.addEventListener("pointermove", function (e) {
+        mx = e.clientX / window.innerWidth - 0.5; my = e.clientY / window.innerHeight - 0.5;
+      }, { passive: true });
+
+      (function loop() {
+        smx += (mx - smx) * 0.06; smy += (my - smy) * 0.06;
+        stage.style.setProperty("--mx", smx.toFixed(3)); stage.style.setProperty("--my", smy.toFixed(3));
+        ctx.clearRect(0, 0, W, H);
+        var visible = cine.getBoundingClientRect().bottom > 0;
+        if (visible) {
+          // גחלים עולות כל הזמן; אחרי הפיצוץ — יותר
+          var rate = exploded ? 3 : 1;
+          for (var k = 0; k < rate; k++) if (parts.length < 700 && Math.random() < 0.6) {
+            parts.push({ x: Math.random() * W, y: H + 10, vx: (Math.random() - 0.5) * 0.6, vy: -(0.6 + Math.random() * 1.8),
+              life: 200 + Math.random() * 200, max: 400, r: 0.5 + Math.random() * 1.8, hue: 20 + Math.random() * 25, ember: true });
+          }
+          ctx.globalCompositeOperation = "lighter";
+          for (var i = parts.length - 1; i >= 0; i--) {
+            var o = parts[i];
+            o.x += o.vx + smx * (o.ember ? 1.2 : 0); o.y += o.vy;
+            if (!o.ember) { o.vx *= 0.965; o.vy = o.vy * 0.965 + 0.06; }
+            else { o.vx += (Math.random() - 0.5) * 0.08; }
+            o.life--;
+            if (o.life <= 0 || o.y < -20 || o.x < -50 || o.x > W + 50) { parts.splice(i, 1); continue; }
+            var t = o.life / o.max, al = Math.min(1, t * 1.6);
+            ctx.strokeStyle = "hsla(" + o.hue + ",100%," + (55 + t * 30) + "%," + al + ")";
+            ctx.lineWidth = o.r; ctx.lineCap = "round";
+            ctx.beginPath(); ctx.moveTo(o.x, o.y); ctx.lineTo(o.x - o.vx * (o.ember ? 2 : 3.2), o.y - o.vy * (o.ember ? 2 : 3.2)); ctx.stroke();
+            if (o.r > 2) { ctx.fillStyle = "hsla(" + o.hue + ",100%,70%," + al * 0.25 + ")"; ctx.beginPath(); ctx.arc(o.x, o.y, o.r * 3, 0, 6.283); ctx.fill(); }
+          }
+          ctx.globalCompositeOperation = "source-over";
+        }
+        requestAnimationFrame(loop);
+      })();
+    }
+  }
+
+  /* רקע תיק העבודות — זום לפי גלילה */
+  var workSec = document.getElementById("work");
+  if (workSec && workSec.querySelector(".work-bg") && !reduced) {
+    window.addEventListener("scroll", function () {
+      var r = workSec.getBoundingClientRect();
+      var v = clamp01((window.innerHeight - r.top) / (window.innerHeight + r.height));
+      workSec.style.setProperty("--wp", v.toFixed(3));
+    }, { passive: true });
+  }
+  function clamp01(v) { return Math.max(0, Math.min(1, v)); }
+
+  /* כרטיסי העבודות "מתפוצצים" פנימה מהמרכז */
+  var bgrid = document.getElementById("work-grid");
+  if (bgrid && "IntersectionObserver" in window && !reduced) {
+    var cards = bgrid.querySelectorAll(".work-card");
+    var gr = bgrid.getBoundingClientRect();
+    var cx = gr.left + gr.width / 2, cy = gr.top + Math.min(gr.height, 900) / 2;
+    cards.forEach(function (c, i) {
+      var r = c.getBoundingClientRect();
+      c.style.setProperty("--bx", (cx - (r.left + r.width / 2)) * 0.85 + "px");
+      c.style.setProperty("--by", (cy - (r.top + r.height / 2)) * 0.85 + "px");
+      c.style.setProperty("--br", ((i % 2 ? 1 : -1) * (8 + (i * 7) % 14)) + "deg");
+      c.style.setProperty("--bd", (i * 0.06) + "s");
+    });
+    bgrid.classList.add("burst-pre");
+    var bio = new IntersectionObserver(function (en) {
+      if (!en[0].isIntersecting) return;
+      bgrid.classList.add("burst-go");
+      requestAnimationFrame(function () { requestAnimationFrame(function () { bgrid.classList.remove("burst-pre"); }); });
+      setTimeout(function () { bgrid.classList.remove("burst-go"); }, 2200);
+      bio.disconnect();
+    }, { threshold: 0.15 });
+    bio.observe(bgrid);
   }
 
   /* פילטר קטגוריות */
@@ -262,24 +472,6 @@
   }
 
   /* =========================================================
-   * Tilt תלת-ממדי לכרטיסים (דסקטופ)
-   * ======================================================= */
-  if (window.matchMedia("(hover: hover) and (pointer: fine)").matches && !reduced) {
-    document.addEventListener("pointermove", function (e) {
-      var card = e.target.closest(".svc-card, .work-card");
-      if (!card) return;
-      var r = card.getBoundingClientRect();
-      var px = (e.clientX - r.left) / r.width - 0.5;
-      var py = (e.clientY - r.top) / r.height - 0.5;
-      card.style.transform = "translateY(-7px) perspective(900px) rotateX(" + (-py * 6) + "deg) rotateY(" + (px * 6) + "deg)";
-    });
-    document.addEventListener("pointerout", function (e) {
-      var card = e.target.closest(".svc-card, .work-card");
-      if (card) card.style.transform = "";
-    });
-  }
-
-  /* =========================================================
    * טופס יצירת קשר — Formspree או mailto fallback
    * ======================================================= */
   var form = document.getElementById("contact-form");
@@ -291,7 +483,7 @@
       var btn = form.querySelector('button[type="submit"]');
       btn.disabled = true; btn.textContent = "שולח…";
 
-      data.append("_subject", "🚀 פנייה חדשה מהאתר — " + data.get("name"));
+      data.append("_subject", "פנייה חדשה מהאתר — " + data.get("name"));
       data.append("_template", "table");
       data.append("_captcha", "false");
 
@@ -308,7 +500,7 @@
       }).then(function () {
         form.reset();
         msg.className = "form-msg ok";
-        msg.textContent = "ההודעה נשלחה! נחזור אליך תוך 24 שעות 🚀";
+        msg.textContent = "ההודעה נשלחה! נחזור אליך תוך 24 שעות.";
       }).catch(function () {
         // fallback: פתיחת טיוטת מייל
         var body =
@@ -323,7 +515,7 @@
         msg.className = "form-msg ok";
         msg.textContent = "נפתחה טיוטת מייל — רק ללחוץ שליחה 📩";
       }).finally(function () {
-        btn.disabled = false; btn.textContent = "שלחו ונחזור אליכם ⚡";
+        btn.disabled = false; btn.textContent = "שלחו ונחזור אליכם";
       });
     });
   }

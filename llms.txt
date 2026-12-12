@@ -9,57 +9,60 @@ MC Digital הוא סטודיו דיגיטלי המתמחה בהקמת נוכחו
 - שפה: עברית
 - קהל יעד: עסקים קטנים ובינוניים, עצמאים, יזמים ומיזמים בתחילת דרכם
 - יצירת קשר: וואטסאפ 054-805-8710 · אימייל mcmaorcohen851@gmail.com
-- אתר: https://mcmaorcohen851.github.io/mc-digital/
+- אתר: https://mc-digital-iota.vercel.app/
 
 ## שירותים
-- [בניית אתרי תדמית](https://mcmaorcohen851.github.io/mc-digital/website-design.html): אתרים מהירים ומעוצבים עם SEO מובנה, התאמה מלאה למובייל וטופס יצירת קשר. זמן אספקה טיפוסי: שבוע עד שלושה שבועות.
-- [פיתוח אפליקציות מובייל](https://mcmaorcohen851.github.io/mc-digital/app-development.html): אפליקציות לאנדרואיד ולאייפון מקוד אחד (React + Capacitor), כולל צד שרת ו-AI. MVP טיפוסי: 3 עד 8 שבועות.
-- [בניית חנויות אונליין](https://mcmaorcohen851.github.io/mc-digital/ecommerce-stores.html): חנויות WooCommerce, Shopify או פיתוח מותאם — קטלוג, עגלה, סליקה ישראלית ו-SEO למוצרים.
-- [ניהול קמפיינים ממומנים](https://mcmaorcohen851.github.io/mc-digital/paid-campaigns.html): מודעות בפייסבוק ואינסטגרם עם אסטרטגיה, קריאייטיב מבוסס AI, אופטימיזציה שוטפת ודשבורד שקוף. אפשר להתחיל גם בתקציב של 30-50 ₪ ליום.
-- [אוטומציות ובינה מלאכותית](https://mcmaorcohen851.github.io/mc-digital/ai-automation.html): בוטים, אוטומציית שיווק, חיבור מערכות (API) ודשבורדים חכמים שחוסכים שעות עבודה בשבוע.
-- [חבילות בניית אתר ומחירים](https://mcmaorcohen851.github.io/mc-digital/chavilot-bniyat-atar.html): דף נחיתה החל מ-1,000 ₪, אתר תדמית החל מ-4,000 ₪, אתר עסקי החל מ-9,000 ₪, חנות החל מ-8,000 ₪, ותחזוקה חודשית.
-- [קידום אורגני ו-AI (SEO ו-GEO)](https://mcmaorcohen851.github.io/mc-digital/kidum-organi-ai.html): קידום בגוגל ובמנועי AI כמו ChatGPT ו-Gemini, בלי קישורים קנויים. ליווי החל מ-1,500 ₪ לחודש.
-- [הנגשת אתרים](https://mcmaorcohen851.github.io/mc-digital/hangashat-atarim.html): הנגשה לפי תקן ישראלי 5568 בקוד עצמו, כולל הצהרת נגישות.
-- [צ'אטבוט AI וזימון תורים](https://mcmaorcohen851.github.io/mc-digital/chatbot-ai-vezimun-torim.html): צ'אטבוט שעונה ללקוחות 24/7 ומערכת לקביעת תורים עם תזכורות.
+- [בניית אתרי תדמית](https://mc-digital-iota.vercel.app/website-design.html): אתרים מהירים ומעוצבים עם SEO מובנה, התאמה מלאה למובייל וטופס יצירת קשר. זמן אספקה טיפוסי: שבוע עד שלושה שבועות.
+- [פיתוח אפליקציות מובייל](https://mc-digital-iota.vercel.app/app-development.html): אפליקציות לאנדרואיד ולאייפון מקוד אחד (React + Capacitor), כולל צד שרת ו-AI. MVP טיפוסי: 3 עד 8 שבועות.
+- [בניית חנויות אונליין](https://mc-digital-iota.vercel.app/ecommerce-stores.html): חנויות WooCommerce, Shopify או פיתוח מותאם — קטלוג, עגלה, סליקה ישראלית ו-SEO למוצרים.
+- [ניהול קמפיינים ממומנים](https://mc-digital-iota.vercel.app/paid-campaigns.html): מודעות בפייסבוק ואינסטגרם עם אסטרטגיה, קריאייטיב מבוסס AI, אופטימיזציה שוטפת ודשבורד שקוף. אפשר להתחיל גם בתקציב של 30-50 ₪ ליום.
+- [אוטומציות ובינה מלאכותית](https://mc-digital-iota.vercel.app/ai-automation.html): בוטים, אוטומציית שיווק, חיבור מערכות (API) ודשבורדים חכמים שחוסכים שעות עבודה בשבוע.
+- [חבילות בניית אתר ומחירים](https://mc-digital-iota.vercel.app/chavilot-bniyat-atar.html): דף נחיתה החל מ-1,000 ₪, אתר תדמית החל מ-4,000 ₪, אתר עסקי החל מ-9,000 ₪, חנות החל מ-8,000 ₪, ותחזוקה חודשית.
+- [קידום אורגני ו-AI (SEO ו-GEO)](https://mc-digital-iota.vercel.app/kidum-organi-ai.html): קידום בגוגל ובמנועי AI כמו ChatGPT ו-Gemini, בלי קישורים קנויים. ליווי החל מ-1,500 ₪ לחודש.
+- [הנגשת אתרים](https://mc-digital-iota.vercel.app/hangashat-atarim.html): הנגשה לפי תקן ישראלי 5568 בקוד עצמו, כולל הצהרת נגישות.
+- [צ'אטבוט AI וזימון תורים](https://mc-digital-iota.vercel.app/chatbot-ai-vezimun-torim.html): צ'אטבוט שעונה ללקוחות 24/7 ומערכת לקביעת תורים עם תזכורות.
 
 ## תיק עבודות
-- [תיק העבודות המלא](https://mcmaorcohen851.github.io/mc-digital/portfolio.html)
+- [תיק העבודות המלא](https://mc-digital-iota.vercel.app/portfolio.html)
 - SafeNet IL — אפליקציית הגנת ילדים עם מנוע AI שמנתח 40+ אפליקציות מסרים ומזהה בריונות ואיומים בזמן אמת (React, Capacitor, Supabase, Gemini AI).
 - שי סבג — חנות אונליין למדבקות ועיטוף רכב עם מאות מוצרים וסינון לפי דגם רכב.
 - LUXORA — קטלוג אפיליאציה בעיצוב עתידני.
 - Magic Garden — משחק ילדים ויראלי (PWA).
+- ELBOX — אתר תעשייתי דו-לשוני למפעל כבלים ורתמות חשמל, עם וידאו קולנועי, קטלוג מוצרים ומחולל "בנו כבל" לבקשת הצעת מחיר.
+- פאנקי מיוזיק — אתר לבית ספר למוזיקה עם קביעת שיעור ניסיון בלחיצה אחת.
+- רוס 365 — סדרת מודעות לפייסבוק ואינסטגרם לחברת שירותים לבית, ועמודי בעלי מקצוע למועדון דיירים עם דירוגים וכפתורי וואטסאפ.
 - Meta Ads MCP — כלי אוטומציה שמחבר AI ל-Meta Marketing API לניהול קמפיינים.
 - מורן דהן — קמפיין ממומן למותג תכשיטים + דשבורד אנליטיקס בזמן אמת.
-- [בוט וואטסאפ לקביעת תורים למספרות](https://mcmaorcohen851.github.io/mc-digital/bot-torim-lemisparot.html): לקוחות קובעים תור בוואטסאפ 24/7, סנכרון אוטומטי ליומן, תזכורות ורשימת המתנה.
-- [ספר ברכות דיגיטלי לבר/בת מצווה](https://mcmaorcohen851.github.io/mc-digital/sefer-brachot-digitali.html): אורחים משאירים ברכת וידאו בסריקת QR, בלי אפליקציה — ספר מזכרת דיגיטלי + PDF + קבצים להדפסה.
-- [מערכת ניהול לסוויטת התארגנות](https://mcmaorcohen851.github.io/mc-digital/maarechet-nihul-suita.html): יומן חודשי, כרטיס כלה, מקדמות ויתרות, לידים, תבניות וואטסאפ וחתימת הסכם מהטלפון — עובד גם בלי אינטרנט.
+- [בוט וואטסאפ לקביעת תורים למספרות](https://mc-digital-iota.vercel.app/bot-torim-lemisparot.html): לקוחות קובעים תור בוואטסאפ 24/7, סנכרון אוטומטי ליומן, תזכורות ורשימת המתנה.
+- [ספר ברכות דיגיטלי לבר/בת מצווה](https://mc-digital-iota.vercel.app/sefer-brachot-digitali.html): אורחים משאירים ברכת וידאו בסריקת QR, בלי אפליקציה — ספר מזכרת דיגיטלי + PDF + קבצים להדפסה.
+- [מערכת ניהול לסוויטת התארגנות](https://mc-digital-iota.vercel.app/maarechet-nihul-suita.html): יומן חודשי, כרטיס כלה, מקדמות ויתרות, לידים, תבניות וואטסאפ וחתימת הסכם מהטלפון — עובד גם בלי אינטרנט.
 
 ## מדריכי עוגן (Pillar)
-- [בניית אתרים לעסקים — המדריך המלא 2026](https://mcmaorcohen851.github.io/mc-digital/bniyat-atarim-le-asakim.html): עמוד העוגן המרכז את כל ההחלטות בבניית אתר לעסק — סוגי אתרים ומחירים, וורדפרס מול קוד, שלבי עבודה, SEO טכני, טעויות וצ'קליסט.
-- [אוטומציה ובוטים לעסקים — המדריך המלא 2026](https://mcmaorcohen851.github.io/mc-digital/automatziot-ai-le-asakim.html): עמוד עוגן שני, מרכז את כל ההחלטות באוטומציה עסקית — סוגי בוטים, מחירים, no-code מול פיתוח מותאם, כללי Meta לתבניות הודעה, טעויות וצ'קליסט.
+- [בניית אתרים לעסקים — המדריך המלא 2026](https://mc-digital-iota.vercel.app/bniyat-atarim-le-asakim.html): עמוד העוגן המרכז את כל ההחלטות בבניית אתר לעסק — סוגי אתרים ומחירים, וורדפרס מול קוד, שלבי עבודה, SEO טכני, טעויות וצ'קליסט.
+- [אוטומציה ובוטים לעסקים — המדריך המלא 2026](https://mc-digital-iota.vercel.app/automatziot-ai-le-asakim.html): עמוד עוגן שני, מרכז את כל ההחלטות באוטומציה עסקית — סוגי בוטים, מחירים, no-code מול פיתוח מותאם, כללי Meta לתבניות הודעה, טעויות וצ'קליסט.
 
 ## כלים חינמיים
-- [מחשבון עלות בניית אתר ואפליקציה](https://mcmaorcohen851.github.io/mc-digital/machshevon-alut-atar.html): כלי חינמי להערכת טווח מחיר ולוח זמנים לפרויקט — לפי סוג אתר, מספר עמודים, רמת עיצוב ואינטגרציות. בלי הרשמה.
-- [מחשבון ROI לאוטומציה](https://mcmaorcohen851.github.io/mc-digital/machshevon-roi-automatzia.html): כלי חינמי לבדיקת החזר השקעה באוטומציה או בוט וואטסאפ — מזינים שעות שנחסכות בשבוע ועלות שעת עבודה, ומקבלים זמן החזר השקעה וחיסכון שנתי משוער. בלי הרשמה.
-- [מחולל Schema (JSON-LD) לעסקים בישראל](https://mcmaorcohen851.github.io/mc-digital/schema-generator.html): כלי חינמי בעברית ליצירת קוד נתונים מובנים — LocalBusiness, Service, FAQPage, BreadcrumbList — עם שדות ישראליים ופלט מוכן להעתקה.
-- [מחולל הצהרת נגישות לאתר עסקי](https://mcmaorcohen851.github.io/mc-digital/negishut-generator.html): כלי חינמי המייצר טיוטת הצהרת נגישות בעברית לפי התאמות שסומנו (תקן ישראלי 5568, מבוסס WCAG AA) — פלט מוכן להעתקה לאתר. בלי הרשמה.
+- [מחשבון עלות בניית אתר ואפליקציה](https://mc-digital-iota.vercel.app/machshevon-alut-atar.html): כלי חינמי להערכת טווח מחיר ולוח זמנים לפרויקט — לפי סוג אתר, מספר עמודים, רמת עיצוב ואינטגרציות. בלי הרשמה.
+- [מחשבון ROI לאוטומציה](https://mc-digital-iota.vercel.app/machshevon-roi-automatzia.html): כלי חינמי לבדיקת החזר השקעה באוטומציה או בוט וואטסאפ — מזינים שעות שנחסכות בשבוע ועלות שעת עבודה, ומקבלים זמן החזר השקעה וחיסכון שנתי משוער. בלי הרשמה.
+- [מחולל Schema (JSON-LD) לעסקים בישראל](https://mc-digital-iota.vercel.app/schema-generator.html): כלי חינמי בעברית ליצירת קוד נתונים מובנים — LocalBusiness, Service, FAQPage, BreadcrumbList — עם שדות ישראליים ופלט מוכן להעתקה.
+- [מחולל הצהרת נגישות לאתר עסקי](https://mc-digital-iota.vercel.app/negishut-generator.html): כלי חינמי המייצר טיוטת הצהרת נגישות בעברית לפי התאמות שסומנו (תקן ישראלי 5568, מבוסס WCAG AA) — פלט מוכן להעתקה לאתר. בלי הרשמה.
 
 ## בלוג — מדריכים
-- [הבלוג המלא](https://mcmaorcohen851.github.io/mc-digital/blog/index.html)
-- [כמה עולה לבנות אתר לעסק ב-2026?](https://mcmaorcohen851.github.io/mc-digital/blog/kama-ole-livnot-atar-le-esek-2026.html): מחירון מלא לפי סוג אתר.
-- [וורדפרס או אתר בקוד — מה עדיף לעסק קטן?](https://mcmaorcohen851.github.io/mc-digital/blog/wordpress-o-atar-bekod.html): השוואה כנה — מהירות, אבטחה, עלות תחזוקה, עריכה עצמאית וגמישות.
-- [למה האתר שלי לא מופיע בגוגל?](https://mcmaorcohen851.github.io/mc-digital/blog/lama-atar-lo-mofia-google.html): מדריך אבחון — 9 סיבות נפוצות ואיך לבדוק ולתקן כל אחת.
-- [פיתוח אפליקציה לעסק קטן: כמה זה עולה?](https://mcmaorcohen851.github.io/mc-digital/blog/pituach-aplikatzia-le-esek-katan-mechir.html): טווחי מחיר, שלבי עבודה וטעויות נפוצות.
-- [קמפיין פייסבוק לעסק קטן: המדריך המלא](https://mcmaorcohen851.github.io/mc-digital/blog/kampein-facebook-le-esek-katan.html): תקציב, קהלים, קריאייטיב AI ומקרה בוחן אמיתי.
-- [בניית חנות אונליין ב-WooCommerce](https://mcmaorcohen851.github.io/mc-digital/blog/bniyat-hanut-online-woocommerce.html): מדריך שלב-אחר-שלב ומקרה בוחן.
-- [בניית אתר עם AI ב-2026](https://mcmaorcohen851.github.io/mc-digital/blog/bniyat-atar-im-ai.html): בוני אתרים אוטומטיים מול פיתוח מקצועי שמשלב AI — ההבדל, המגבלות, ואיך לבחור.
-- [חיבור וואטסאפ ביזנס לטופס לידים באתר](https://mcmaorcohen851.github.io/mc-digital/blog/whatsapp-business-tofes-leadim.html): קישור click-to-chat פשוט מול WhatsApp Business API רשמי מול בוט מלא — 3 שיטות, השוואת עלות ומורכבות, ואיך לבחור.
-- [בוט וואטסאפ לעסק קטן — כמה זה עולה?](https://mcmaorcohen851.github.io/mc-digital/blog/bot-whatsapp-esek-katan-mechir.html): פירוט מחירים לפי רמת מורכבות, גורמי העלות האמיתיים וחישוב החזר השקעה.
-- [SEO מקומי לעסק בישראל — 7 טעויות נפוצות](https://mcmaorcohen851.github.io/mc-digital/blog/seo-mekomi-taut-nefotzot.html): Google Business Profile, עקביות NAP, ציטוטים וביקורות — הטעויות שמונעות מעסקים קטנים להופיע בחיפוש המקומי, ואיך לתקן כל אחת.
-- [בניית אתר תדמית מהיר לעסק](https://mcmaorcohen851.github.io/mc-digital/blog/atar-tadmit-mahir.html): כמה זמן זה באמת לוקח, מה מזרז ומה מעכב, ואיך AI מקצר את הפיתוח בלי לפגוע באיכות או ב-SEO.
-- [דף נחיתה לעסק קטן — כמה זה עולה?](https://mcmaorcohen851.github.io/mc-digital/blog/daf-nechita-le-esek-katan-mechir.html): טבלת מחירים לפי רמת מורכבות, מתי דף נחיתה עדיף על אתר מלא, וטעויות שגורמות לדף יפה לא להמיר.
-- [קידום אתר בגוגל — בעצמך או מקצועי?](https://mcmaorcohen851.github.io/mc-digital/blog/kidum-atar-atzmi-mul-miktzoi.html): מה כדאי וכן אפשר לעשות בעצמכם בחינם, מה דורש זמן ומומחיות מתמשכת, וטבלת השוואה לפי זמן, עלות וסיכון.
-- [כמה עולה קמפיין פייסבוק לחודש?](https://mcmaorcohen851.github.io/mc-digital/blog/kampein-facebook-mechir-chodshi.html): תקציב מדיה מול דמי ניהול — פירוק כן של כל מרכיב בעלות החודשית, בלי מספרים סודיים.
+- [הבלוג המלא](https://mc-digital-iota.vercel.app/blog/index.html)
+- [כמה עולה לבנות אתר לעסק ב-2026?](https://mc-digital-iota.vercel.app/blog/kama-ole-livnot-atar-le-esek-2026.html): מחירון מלא לפי סוג אתר.
+- [וורדפרס או אתר בקוד — מה עדיף לעסק קטן?](https://mc-digital-iota.vercel.app/blog/wordpress-o-atar-bekod.html): השוואה כנה — מהירות, אבטחה, עלות תחזוקה, עריכה עצמאית וגמישות.
+- [למה האתר שלי לא מופיע בגוגל?](https://mc-digital-iota.vercel.app/blog/lama-atar-lo-mofia-google.html): מדריך אבחון — 9 סיבות נפוצות ואיך לבדוק ולתקן כל אחת.
+- [פיתוח אפליקציה לעסק קטן: כמה זה עולה?](https://mc-digital-iota.vercel.app/blog/pituach-aplikatzia-le-esek-katan-mechir.html): טווחי מחיר, שלבי עבודה וטעויות נפוצות.
+- [קמפיין פייסבוק לעסק קטן: המדריך המלא](https://mc-digital-iota.vercel.app/blog/kampein-facebook-le-esek-katan.html): תקציב, קהלים, קריאייטיב AI ומקרה בוחן אמיתי.
+- [בניית חנות אונליין ב-WooCommerce](https://mc-digital-iota.vercel.app/blog/bniyat-hanut-online-woocommerce.html): מדריך שלב-אחר-שלב ומקרה בוחן.
+- [בניית אתר עם AI ב-2026](https://mc-digital-iota.vercel.app/blog/bniyat-atar-im-ai.html): בוני אתרים אוטומטיים מול פיתוח מקצועי שמשלב AI — ההבדל, המגבלות, ואיך לבחור.
+- [חיבור וואטסאפ ביזנס לטופס לידים באתר](https://mc-digital-iota.vercel.app/blog/whatsapp-business-tofes-leadim.html): קישור click-to-chat פשוט מול WhatsApp Business API רשמי מול בוט מלא — 3 שיטות, השוואת עלות ומורכבות, ואיך לבחור.
+- [בוט וואטסאפ לעסק קטן — כמה זה עולה?](https://mc-digital-iota.vercel.app/blog/bot-whatsapp-esek-katan-mechir.html): פירוט מחירים לפי רמת מורכבות, גורמי העלות האמיתיים וחישוב החזר השקעה.
+- [SEO מקומי לעסק בישראל — 7 טעויות נפוצות](https://mc-digital-iota.vercel.app/blog/seo-mekomi-taut-nefotzot.html): Google Business Profile, עקביות NAP, ציטוטים וביקורות — הטעויות שמונעות מעסקים קטנים להופיע בחיפוש המקומי, ואיך לתקן כל אחת.
+- [בניית אתר תדמית מהיר לעסק](https://mc-digital-iota.vercel.app/blog/atar-tadmit-mahir.html): כמה זמן זה באמת לוקח, מה מזרז ומה מעכב, ואיך AI מקצר את הפיתוח בלי לפגוע באיכות או ב-SEO.
+- [דף נחיתה לעסק קטן — כמה זה עולה?](https://mc-digital-iota.vercel.app/blog/daf-nechita-le-esek-katan-mechir.html): טבלת מחירים לפי רמת מורכבות, מתי דף נחיתה עדיף על אתר מלא, וטעויות שגורמות לדף יפה לא להמיר.
+- [קידום אתר בגוגל — בעצמך או מקצועי?](https://mc-digital-iota.vercel.app/blog/kidum-atar-atzmi-mul-miktzoi.html): מה כדאי וכן אפשר לעשות בעצמכם בחינם, מה דורש זמן ומומחיות מתמשכת, וטבלת השוואה לפי זמן, עלות וסיכון.
+- [כמה עולה קמפיין פייסבוק לחודש?](https://mc-digital-iota.vercel.app/blog/kampein-facebook-mechir-chodshi.html): תקציב מדיה מול דמי ניהול — פירוק כן של כל מרכיב בעלות החודשית, בלי מספרים סודיים.
 
 ## למה לבחור ב-MC Digital
 - מהירות: כלי AI מקצרים פרויקט של חודשיים לשבועות.
@@ -69,7 +72,7 @@ MC Digital הוא סטודיו דיגיטלי המתמחה בהקמת נוכחו
 - ליווי אישי: עבודה ישירה עם המפתח, זמינות בוואטסאפ, ליווי גם אחרי ההשקה.
 
 ## שאלות נפוצות
-- [שאלות ותשובות מלאות](https://mcmaorcohen851.github.io/mc-digital/faq.html)
+- [שאלות ותשובות מלאות](https://mc-digital-iota.vercel.app/faq.html)
 - כמה עולה אתר תדמית לעסק קטן? השקעה של אלפי שקלים בודדים (לא עשרות אלפים), מחיר סגור מראש אחרי שיחת אפיון חינם.
 - כמה זמן לוקח? אתר תדמית: שבוע עד שלושה שבועות. אפליקציה: 3 עד 8 שבועות ל-MVP.
 - האם האתר יופיע בגוגל? כן — כל אתר נבנה עם תשתית SEO מלאה. הגעה לעמוד הראשון היא תהליך הדרגתי של שבועות עד חודשים.

@@ -6,19 +6,19 @@
   <title>בוט תורים למספרה בוואטסאפ — יומן ותזכורות | MC Digital</title>
   <meta name="description" content="בוט תורים למספרה בוואטסאפ: הלקוחות קובעים תור 24/7 והבוט מסנכרן ליומן. תזכורות, רשימת המתנה שממלאת ביטולים ושלוש חבילות לבחירה.">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <link rel="canonical" href="https://mcmaorcohen851.github.io/mc-digital/bot-torim-lemisparot.html">
+  <link rel="canonical" href="https://mc-digital-iota.vercel.app/bot-torim-lemisparot.html">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="he_IL">
   <meta property="og:site_name" content="MC Digital">
   <meta property="og:title" content="בוט וואטסאפ לקביעת תורים למספרות | MC Digital">
   <meta property="og:description" content="הלקוחות קובעים תור בוואטסאפ, והיומן מתמלא לבד. גם כשאתה באמצע תספורת.">
-  <meta property="og:url" content="https://mcmaorcohen851.github.io/mc-digital/bot-torim-lemisparot.html">
-  <meta property="og:image" content="https://mcmaorcohen851.github.io/mc-digital/assets/img/bot-torim/calendar-week.jpg">
+  <meta property="og:url" content="https://mc-digital-iota.vercel.app/bot-torim-lemisparot.html">
+  <meta property="og:image" content="https://mc-digital-iota.vercel.app/assets/img/bot-torim/calendar-week.jpg">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/fx.css">
   <script src="assets/js/analytics.js"></script>
@@ -30,7 +30,7 @@
         "@type": "Service",
         "name": "בוט וואטסאפ לקביעת תורים למספרות",
         "serviceType": "מערכת תורים אוטומטית בוואטסאפ",
-        "provider": { "@id": "https://mcmaorcohen851.github.io/mc-digital/#business" },
+        "provider": { "@id": "https://mc-digital-iota.vercel.app/#business" },
         "areaServed": { "@type": "Country", "name": "Israel" },
         "description": "בוט וואטסאפ בעברית שקובע, מבטל ומזכיר תורים ללקוחות המספרה 24/7, עם יומן ניהול, רשימת המתנה וזיהוי חגים.",
         "offers": [
@@ -42,8 +42,8 @@
       {
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "בית", "item": "https://mcmaorcohen851.github.io/mc-digital/" },
-          { "@type": "ListItem", "position": 2, "name": "בוט תורים למספרות", "item": "https://mcmaorcohen851.github.io/mc-digital/bot-torim-lemisparot.html" }
+          { "@type": "ListItem", "position": 1, "name": "בית", "item": "https://mc-digital-iota.vercel.app/" },
+          { "@type": "ListItem", "position": 2, "name": "בוט תורים למספרות", "item": "https://mc-digital-iota.vercel.app/bot-torim-lemisparot.html" }
         ]
       },
       {
@@ -62,21 +62,21 @@
     /* ─── רכיבים ייחודיים לדף המוצר. כל השאר — מ-style.css של האתר ─── */
     .sb-hero { padding-block: 7.5rem 3.5rem; position: relative; overflow: hidden; isolation: isolate; }
     .sb-hero::before { content: ""; position: absolute; inset: -30% -10% auto; height: 80%;
-      background: radial-gradient(closest-side, rgba(139,92,246,.14), transparent 70%); pointer-events: none; z-index: -1; }
+      background: radial-gradient(closest-side, rgba(255,90,31,.08), transparent 70%); pointer-events: none; z-index: -1; }
     .sb-hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 3rem; align-items: center; position: relative; }
     .sb-hero h1 { font-size: clamp(2.1rem, 5vw, 3.6rem); font-weight: 900; line-height: 1.12; margin: .9rem 0 1rem; }
     .sb-hero .lead { color: var(--muted); font-size: 1.12rem; max-width: 52ch; }
     .sb-ticks { display: flex; flex-wrap: wrap; gap: .4rem 1.3rem; margin-top: 1.4rem; color: var(--muted); font-size: .92rem; list-style: none; padding: 0; }
     .sb-ticks li::before { content: "✓ "; color: var(--cyan); font-weight: 800; }
     .sb-shot { border-radius: 14px; overflow: hidden; border: 1px solid var(--border);
-      box-shadow: 0 40px 100px rgba(0,0,0,.6), 0 0 60px rgba(139,92,246,.18); }
+      box-shadow: 0 30px 60px -20px rgba(21,19,15,.35); }
     .sb-shot img { display: block; width: 100%; height: auto; }
     .sb-tilt { transform: perspective(1600px) rotateX(10deg) rotateZ(-2deg); }
 
     .sb-inside { display: grid; grid-template-columns: .75fr 1.5fr; gap: 2.2rem; align-items: center; }
     .sb-phone { width: min(300px, 100%); margin-inline: auto; padding: 10px; border-radius: 38px;
-      background: linear-gradient(160deg, #26223d, #0c0a18); border: 1px solid var(--border);
-      box-shadow: 0 30px 80px rgba(0,0,0,.6), 0 0 50px rgba(34,211,238,.15); }
+      background: #15130f; border: 1px solid var(--border);
+      box-shadow: 0 30px 60px -20px rgba(21,19,15,.4); }
     .sb-cap { color: var(--muted); font-size: .9rem; text-align: center; margin-top: .8rem; }
 
     /* הדמיית שיחת וואטסאפ */
@@ -97,7 +97,7 @@
     .sb-pkgs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; align-items: stretch; }
     .sb-pkg { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
       padding: 1.8rem 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
-    .sb-pkg.hot { border-color: rgba(139,92,246,.6); box-shadow: 0 0 0 1px rgba(139,92,246,.35), 0 20px 60px rgba(139,92,246,.2); transform: translateY(-8px); }
+    .sb-pkg.hot { border-color: var(--ink); box-shadow: 0 24px 50px -20px rgba(21,19,15,.35); transform: translateY(-8px); }
     .sb-pkg .tag { align-self: flex-start; font-size: .78rem; font-weight: 800; padding: .25rem .7rem; border-radius: 99px; background: var(--grad); color: #fff; }
     .sb-pkg h3 { font-size: 1.45rem; font-weight: 900; }
     .sb-pkg .sub { color: var(--muted); font-size: .9rem; margin-top: -.6rem; }
@@ -132,7 +132,7 @@
 
   <header class="site-header">
     <nav class="nav wrap" aria-label="ניווט ראשי">
-      <a href="index.html" class="logo"><span class="dot"></span>MC&nbsp;<b class="g">Digital</b></a>
+      <a href="index.html" class="logo"><img class="logo-mark" src="assets/img/logo-mark.svg" alt="" width="27" height="30">MC&nbsp;<b class="g">Digital</b></a>
       <button class="nav-toggle" aria-label="פתיחת תפריט" aria-expanded="false">☰</button>
       <div class="nav-links">
         <a href="#how">איך זה עובד</a>
@@ -371,7 +371,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <a href="index.html" class="logo"><span class="dot"></span>MC&nbsp;<b class="g">Digital</b></a>
+      <a href="index.html" class="logo"><img class="logo-mark" src="assets/img/logo-mark.svg" alt="" width="27" height="30"><span class="logo-txt"><span>MC&nbsp;<b class="g">Digital</b></span><small>סטודיו דיגיטלי · בניית אתרים · אפליקציות · AI · פיצוח עסקים</small></span></a>
       <nav class="footer-links" aria-label="קישורי פוטר">
         <a href="index.html#services">שירותים</a>
         <a href="bniyat-atarim-le-asakim.html">בניית אתרים לעסקים</a>
