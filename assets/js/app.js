@@ -339,7 +339,7 @@
       p = clamp(-r.top / (total || 1), 0, 1);
       var s = clamp((p - 0.02) / 0.24, 0, 1); s = 1 - Math.pow(1 - s, 3);
       var boom = clamp((p - 0.3) / 0.04, 0, 1);
-      var q = clamp((p - 0.82) / 0.12, 0, 1);
+      var q = clamp((p - 0.76) / 0.12, 0, 1);
       want = clamp(p / 0.8, 0, 1); fdraw();
       stage.style.setProperty("--p", p.toFixed(4));
       stage.style.setProperty("--s", s.toFixed(4));

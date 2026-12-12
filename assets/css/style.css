@@ -489,10 +489,17 @@ a.work-card:hover .work-link { color: #ffd2c0; }
   .cine { height: 340vh; }
   .cine-title .half { font-size: 15.5vw; letter-spacing: -.04em; }
   .cine-kicker { top: calc(50% + 11vw); letter-spacing: .03em; font-size: .74rem; padding-inline: 1rem; line-height: 1.7; }
-  .hero-panel { inset-inline: 1rem; width: auto; top: auto; bottom: 1rem; padding: 1.4rem 1.3rem; transform: translate3d(0, calc((1 - var(--q)) * 60px), 0); }
-  .hero-panel p.lead { font-size: .95rem; margin-block: .7rem 1rem; }
-  .hero-stats { margin-top: 1rem; padding-top: .8rem; }
-  .hero-stats .s b { font-size: 1.4rem; }
+  /* מובייל: הפאנל נצמד מתחת לכותרת העליונה ומרוכז באזור הפנוי, כדי שה-H1 לא ייחתך */
+  .hero-panel { inset-inline: .9rem; width: auto; top: calc(66px + .8rem); bottom: auto; max-height: calc(100% - 66px - 1.6rem); overflow: hidden;
+    padding: 1.15rem 1.15rem 1rem; border-radius: 22px; transform: translate3d(0, calc((1 - var(--q)) * 40px), 0); }
+  .hero-badge { display: none; }
+  .hero-panel h1 { font-size: clamp(1.6rem, 7.4vw, 2rem); line-height: 1.1; }
+  .hero-panel p.lead { font-size: .9rem; line-height: 1.55; margin-block: .6rem .9rem; }
+  .hero-panel .hero-actions { gap: .55rem; }
+  .hero-panel .hero-actions .btn { padding-block: .7rem; }
+  .hero-stats { margin-top: .9rem; padding-top: .7rem; }
+  .hero-stats .s b { font-size: 1.3rem; }
+  .cine-stage .orbit { opacity: calc(1 - var(--q)); }
   .orbit { width: 84px; height: 84px; inset-inline-end: 4%; top: 13%; bottom: auto; }
   .orbit .core { width: 34px; height: 34px; font-size: 1rem; }
   .scroll-cue { display: none; }
