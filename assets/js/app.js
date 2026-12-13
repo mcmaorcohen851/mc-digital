@@ -115,29 +115,12 @@
       alt: "אתר פאנקי מיוזיק — עמוד הבית עם הכותרת 'שיעור אחד. בלי התחייבות.'"
     },
     {
-      id: "ross365", size: "tall", isNew: true, home: true,
-      name: "רוס 365 — סדרת מודעות לבית חכם",
-      cat: "ads", catLabel: "קמפיינים",
-      desc: "שלוש מודעות לפייסבוק ואינסטגרם לחברת שירות לבית חכם — מחיר, סקרנות ושירות. כל מודעה בודקת זווית אחרת מול אותו קהל.",
-      fan: ["assets/img/new/ross365-ad-1.jpg", "assets/img/new/ross365-ad-2.jpg", "assets/img/new/ross365-ad-3.jpg"],
-      bg: "#0b1a3a",
-      alt: "שלוש מודעות של רוס 365 בפריסת מניפה"
-    },
-    {
-      id: "elbox", size: "wide", isNew: true, home: true,
-      name: "ELBOX — אתר למפעל כבלים ורתמות חשמל",
-      cat: "web", catLabel: "אתרי תדמית",
-      desc: "אתר תעשייתי דו-לשוני עם וידאו קולנועי, קטלוג מוצרים ומחולל \"בנו כבל\" שמייצר בקשה להצעת מחיר. עיצוב נקי שמדבר לקניינים ומהנדסים.",
-      img: "assets/img/new/elbox.jpg",
-      alt: "עמוד הבית של ELBOX — כבל חשמל בתקריב לצד כותרת כחולה"
-    },
-    {
-      id: "dayaril", size: "wide", isNew: true, home: true,
-      name: "עמודי בעלי מקצוע למועדון דיירים",
-      cat: "web", catLabel: "עיצוב UI",
-      desc: "כרטיס אישי לכל בעל מקצוע עם דירוג, ביקורות וכפתורי וואטסאפ וחיוג, ועמוד קטגוריה עם סינון. מתוכנן קודם כל למובייל.",
-      img: "assets/img/new/dayaril-pro.jpg",
-      alt: "שלושה מסכי מובייל של עמודי בעלי מקצוע עם כרטיסי דירוג"
+      id: "funky-app", isNew: true, home: true,
+      name: "פאנקי מיוזיק — אפליקציית ניהול לבית הספר",
+      cat: "apps", catLabel: "אפליקציית ניהול",
+      desc: "יומן שיעורים וחדרים, סימון נוכחות מהטלפון של המורה, שיעורי השלמה וחישוב תשלומים למורים — במקום אקסלים והודעות וואטסאפ.",
+      img: "assets/img/apps/funky-app.jpg",
+      alt: "אפליקציית הניהול של פאנקי מיוזיק — יומן שיעורים שבועי (נתוני הדגמה)"
     },
     {
       id: "safenet", size: "wide", home: true,
@@ -148,13 +131,45 @@
       alt: "אפליקציית SafeNet IL — מסך ניטור הודעות עם התראות AI"
     },
     {
-      id: "sefer-brachot", size: "wide", home: true,
-      name: "ספר ברכות דיגיטלי לבר/בת מצווה",
-      cat: "web", catLabel: "מוצר דיגיטלי",
-      desc: "האורחים סורקים QR ומשאירים ברכה בווידאו, תמונה או טקסט. בסוף — ספר מזכרת לדפדוף, PDF לוואטסאפ וקבצים להדפסה.",
-      img: "assets/img/sefer-brachot/spread-cover.jpg",
-      alt: "ספר ברכות דיגיטלי — עמוד פתיחה עם ברכות אורחים",
-      link: "sefer-brachot-digitali.html"
+      id: "elbox", size: "wide", isNew: true, home: true,
+      name: "ELBOX — אתר למפעל כבלים ורתמות חשמל",
+      cat: "web", catLabel: "אתרי תדמית",
+      desc: "אתר תעשייתי דו-לשוני עם וידאו קולנועי, קטלוג מוצרים ומחולל \"בנו כבל\" שמייצר בקשה להצעת מחיר. עיצוב נקי שמדבר לקניינים ומהנדסים.",
+      img: "assets/img/new/elbox.jpg",
+      alt: "עמוד הבית של ELBOX — כבל חשמל בתקריב לצד כותרת כחולה"
+    },
+    {
+      id: "shifts", home: true,
+      name: "מערכת סידור משמרות לצוות תפעול",
+      cat: "apps", catLabel: "אפליקציית ניהול",
+      desc: "סידור עבודה חודשי דיגיטלי: עריכה בגרירה למנהלים, בקשות החלפה באישור מנהל, התראות וממשק API למערכות אחרות.",
+      img: "assets/img/apps/shifts.jpg",
+      alt: "מערכת סידור משמרות — לוח חודשי צבעוני עם בקשות החלפה (נתוני הדגמה)"
+    },
+    {
+      id: "tablely", isNew: true, home: true,
+      name: "Tablely — הזמנת שולחן במסעדות",
+      cat: "apps", catLabel: "אב-טיפוס",
+      desc: "חיפוש מסעדה והזמנה לסועדים, ולמסעדה: מפת שולחנות חיה, ציר זמן, דמי שמירת מקום ונתונים. גרסת הדגמה עובדת.",
+      img: "assets/img/apps/tablely.jpg",
+      alt: "Tablely — מפת שולחנות של מסעדה (נתוני הדגמה)"
+    },
+    {
+      id: "ross365", size: "tall", isNew: true, home: true,
+      name: "רוס 365 — סדרת מודעות לבית חכם",
+      cat: "ads", catLabel: "קמפיינים",
+      desc: "שלוש מודעות לפייסבוק ואינסטגרם לחברת שירות לבית חכם — מחיר, סקרנות ושירות. כל מודעה בודקת זווית אחרת מול אותו קהל.",
+      fan: ["assets/img/new/ross365-ad-1.jpg", "assets/img/new/ross365-ad-2.jpg", "assets/img/new/ross365-ad-3.jpg"],
+      bg: "#0b1a3a",
+      alt: "שלוש מודעות של רוס 365 בפריסת מניפה"
+    },
+    {
+      id: "dayaril", size: "wide", isNew: true, home: true,
+      name: "עמודי בעלי מקצוע למועדון דיירים",
+      cat: "web", catLabel: "עיצוב UI",
+      desc: "כרטיס אישי לכל בעל מקצוע עם דירוג, ביקורות וכפתורי וואטסאפ וחיוג, ועמוד קטגוריה עם סינון. מתוכנן קודם כל למובייל.",
+      img: "assets/img/new/dayaril-pro.jpg",
+      alt: "שלושה מסכי מובייל של עמודי בעלי מקצוע עם כרטיסי דירוג"
     },
     {
       id: "maarechet-nihul-suita", home: true,
@@ -164,6 +179,31 @@
       img: "assets/img/hatzar-hakala/calendar-desktop.jpg",
       alt: "מערכת ניהול לסוויטת התארגנות — יומן חודשי עם אירועים",
       link: "maarechet-nihul-suita.html"
+    },
+    {
+      id: "shivukit", isNew: true, home: true,
+      name: "שיווקית — שיווק אוטומטי לעסקים קטנים",
+      cat: "auto", catLabel: "אוטומציה / AI",
+      desc: "מעלים סרטון מהטלפון, ה-AI עורך, כותב פוסטים ומתזמן לרשתות — ובעל העסק רק מאשר. כולל לוח תוכן ודוחות.",
+      img: "assets/img/apps/shivukit.jpg",
+      alt: "שיווקית — מסך הבית עם נתוני צפיות ותוכן מתוזמן (נתוני הדגמה)"
+    },
+    {
+      id: "tamlil", home: true,
+      name: "תמליל — תמלול וסיכום שיחות בעברית",
+      cat: "apps", catLabel: "אפליקציית AI",
+      desc: "מעלים הקלטה ומקבלים תמלול עם חותמות זמן, הפרדה בין דוברים, סיכום ומשימות — וייצוא ל-Word או כתוביות.",
+      img: "assets/img/apps/tamlil.jpg",
+      alt: "תמליל — עמוד הבית של אפליקציית התמלול בעברית"
+    },
+    {
+      id: "sefer-brachot", size: "wide", home: true,
+      name: "ספר ברכות דיגיטלי לבר/בת מצווה",
+      cat: "web", catLabel: "מוצר דיגיטלי",
+      desc: "האורחים סורקים QR ומשאירים ברכה בווידאו, תמונה או טקסט. בסוף — ספר מזכרת לדפדוף, PDF לוואטסאפ וקבצים להדפסה.",
+      img: "assets/img/sefer-brachot/spread-cover.jpg",
+      alt: "ספר ברכות דיגיטלי — עמוד פתיחה עם ברכות אורחים",
+      link: "sefer-brachot-digitali.html"
     },
     {
       id: "shai-sabag", home: true,
@@ -192,12 +232,68 @@
       alt: "דשבורד קמפיין מורן דהן — גרפים ומדדי ביצוע"
     },
     {
-      id: "luxora",
-      name: "LUXORA — קטלוג דילים יוקרתי",
-      cat: "web", catLabel: "אתר אפיליאציה",
-      desc: "קטלוג מוצרים דינמי, עמודי מוצר ומערכת קישורים חכמה שמייצרת הכנסה מכל הפניה.",
-      img: "assets/img/projects/luxora-live.jpg",
-      alt: "אתר LUXORA — קטלוג דילים"
+      id: "magiim",
+      name: "מגיעים! — אישורי הגעה והזמנות דיגיטליות",
+      cat: "apps", catLabel: "מוצר דיגיטלי",
+      desc: "הזמנה מעוצבת, אישורי הגעה בקישור אישי, תזכורות וואטסאפ וניהול מוזמנים לחתונה, בר/בת מצווה וברית.",
+      img: "assets/img/apps/magiim.jpg",
+      alt: "מגיעים — אישורי הגעה והזמנה דיגיטלית לאירועים"
+    },
+    {
+      id: "crm",
+      name: "CRM לניהול לידים, משימות ופרויקטים",
+      cat: "apps", catLabel: "מערכת ניהול",
+      desc: "קנבן בגרירה, תצוגת טבלה, לוח שנה, אוטומציות והתראות — וחיבור ל-AI שמעדכן משימות לבד.",
+      img: "assets/img/apps/crm.jpg",
+      alt: "מערכת CRM — קנבן לידים (נתוני הדגמה)"
+    },
+    {
+      id: "safeinvoice",
+      name: "מערכת קבלות לעוסק פטור",
+      cat: "apps", catLabel: "מערכת ניהול",
+      desc: "הפקת קבלה ממותגת ב-PDF, מעקב אחרי תקרת העוסק הפטור, ניהול לקוחות וייצוא מסודר לרואה החשבון.",
+      img: "assets/img/apps/safeinvoice.jpg",
+      alt: "מערכת קבלות לעוסק פטור — לוח בקרה (נתוני הדגמה)"
+    },
+    {
+      id: "snapprint",
+      name: "צלם-הדפס — מתמונה למודל תלת-ממד",
+      cat: "apps", catLabel: "אב-טיפוס",
+      desc: "מעלים תמונה ומקבלים מחזיק מפתחות, מגנט או כיסוי מוכן להדפסת תלת-ממד — עם בדיקות הדפסה וחישוב עלות.",
+      img: "assets/img/apps/snapprint.jpg",
+      alt: "צלם-הדפס — תצוגת תלת-ממד של מחזיק מפתחות בצורת חתול"
+    },
+    {
+      id: "bandolero",
+      name: "Bandolero — חנות שעונים ואביזרים",
+      cat: "web", catLabel: "חנות אונליין",
+      desc: "עיצוב יוקרתי בירוק עמוק, קטלוג לפי מותג וקטגוריה, מועדפים ופנייה ישירה בוואטסאפ.",
+      img: "assets/img/apps/bandolero.jpg",
+      alt: "Bandolero — עמוד הבית של חנות השעונים"
+    },
+    {
+      id: "elbox-tasks",
+      name: "ELBOX — לוח משימות לצוות המפעל",
+      cat: "apps", catLabel: "אפליקציית צוות",
+      desc: "לוח משימות פנימי בעיצוב המותג, עם כניסה מאובטחת רק לאנשי הצוות שהוזמנו.",
+      img: "assets/img/apps/elbox-tasks.jpg",
+      alt: "ELBOX — מסך הכניסה ללוח המשימות של הצוות"
+    },
+    {
+      id: "granicline",
+      name: "גרניקלין — קמפיין וואטסאפ וסרטונים",
+      cat: "ads", catLabel: "קמפיינים",
+      desc: "קמפיין בפייסבוק ואינסטגרם שמוביל ישר לשיחת וואטסאפ, עם סדרת סרטוני מודעה בעברית ודוח יומי אוטומטי.",
+      img: "assets/img/apps/granicline.jpg",
+      alt: "מודעת וידאו של גרניקלין — ניקוי בלחץ מים"
+    },
+    {
+      id: "nitzan-card",
+      name: "ניצן כהן — כרטיס ביקור דיגיטלי",
+      cat: "web", catLabel: "כרטיס ביקור דיגיטלי",
+      desc: "שמירת איש קשר בלחיצה, חיוג, וואטסאפ וניווט — עם קוד QR מוכן להדפסה.",
+      img: "assets/img/apps/nitzan-card.jpg",
+      alt: "כרטיס ביקור דיגיטלי של ניצן כהן, פיננסים וביטוח"
     },
     {
       id: "magic-garden", size: "wide",
@@ -208,12 +304,52 @@
       alt: "משחק Magic Garden — גינה קסומה עם יצורים"
     },
     {
+      id: "boomerang",
+      name: "בומרנג — בדיקת פיצוי על טיסות",
+      cat: "apps", catLabel: "אב-טיפוס",
+      desc: "בודקים אם מגיע פיצוי על טיסה שבוטלה או התעכבה, ומפיקים מכתב דרישה מוכן לשליחה.",
+      img: "assets/img/apps/boomerang.jpg",
+      alt: "בומרנג — מסך הפתיחה של אפליקציית פיצויי טיסה"
+    },
+    {
+      id: "nihul-kesafim",
+      name: "ניהול כספים — מי חייב למי",
+      cat: "apps", catLabel: "אפליקציה",
+      desc: "מעקב פשוט אחרי הלוואות וחובות: מי חייב, כמה ועד מתי — עם סיכומים, חיפוש וסינון.",
+      img: "assets/img/apps/nihul-kesafim.jpg",
+      alt: "אפליקציית ניהול כספים — מעקב חובות והלוואות"
+    },
+    {
+      id: "morning-sandwich",
+      name: "הכריך של הבוקר — אפליקציה משפחתית",
+      cat: "apps", catLabel: "אפליקציה",
+      desc: "כל ילד בוחר בערב את הכריך למחר, וההורים מקבלים רשימה מסודרת לבוקר. קליל, צבעוני ומותאם לטלפון.",
+      img: "assets/img/apps/morning-sandwich.jpg",
+      alt: "הכריך של הבוקר — מסך בחירת הילד (שמות להדגמה)"
+    },
+    {
+      id: "luxora",
+      name: "LUXORA — קטלוג דילים יוקרתי",
+      cat: "web", catLabel: "אתר אפיליאציה",
+      desc: "קטלוג מוצרים דינמי, עמודי מוצר ומערכת קישורים חכמה שמייצרת הכנסה מכל הפניה.",
+      img: "assets/img/projects/luxora-live.jpg",
+      alt: "אתר LUXORA — קטלוג דילים"
+    },
+    {
       id: "meta-ads-mcp", size: "wide",
       name: "Meta Ads MCP — אוטומציית קמפיינים",
       cat: "auto", catLabel: "אוטומציה / AI",
       desc: "כלי שמחבר AI ישירות ל-Meta Marketing API: ניהול קמפיינים, משיכת ביצועים ואופטימיזציה בפקודה אחת.",
       img: "assets/img/projects/meta-ads-mcp.svg", bg: "#0c0a18",
       alt: "Meta Ads MCP — טרמינל ניהול קמפיינים"
+    },
+    {
+      id: "data-tools",
+      name: "ערכת כלי נתונים לשיווק ומחקר",
+      cat: "auto", catLabel: "אוטומציה / AI",
+      desc: "סדרת כלים אוטומטיים: בדיקת SEO לעמוד, צילום אתרים, זיהוי כלי שיווק באתר, איסוף פרטי קשר ציבוריים ועוד.",
+      img: "assets/img/apps/data-tools.jpg",
+      alt: "אייקונים של ערכת כלי הנתונים"
     }
   ];
 
