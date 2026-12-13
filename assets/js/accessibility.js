@@ -19,7 +19,7 @@
     html.classList.toggle("acc-links", !!state.links);
     html.classList.toggle("acc-motion", !!state.motion);
     localStorage.setItem(KEY, JSON.stringify(state));
-    document.querySelectorAll("[data-toggle]").forEach(b => b.classList.toggle("active", !!state[b.dataset.toggle]));
+    document.querySelectorAll("[data-toggle]").forEach(b => { const on = !!state[b.dataset.toggle]; b.classList.toggle("active", on); b.setAttribute("aria-pressed", String(on)); });
   }
   apply();
 

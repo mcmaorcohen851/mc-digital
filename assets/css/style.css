@@ -581,13 +581,25 @@ a.work-card:hover .work-link { color: var(--text); }
 html.acc-font-1 { font-size: 112.5%; }
 html.acc-font-2 { font-size: 125%; }
 html.acc-font-3 { font-size: 140%; }
-html.acc-contrast { --text: #000; --muted: #111; --bg: #fff; --bg-2: #fff; --surface: #fff; --surface-2: #fff; --border: #000; --border-2: #000; --accent-ink: #8a2500; --cyan: #8a2500; }
+html.acc-contrast { --text: #000; --muted: #111; --body: #111; --accent: #a83200; --gold: #7a4b00; --green: #0a6b33; --bg: #fff; --bg-2: #fff; --surface: #fff; --surface-2: #fff; --border: #000; --border-2: #000; --accent-ink: #8a2500; --cyan: #8a2500; }
 html.acc-contrast body { background: #fff !important; }
 html.acc-contrast body::before { display: none; }
 html.acc-contrast .sec-dark, html.acc-contrast .site-footer, html.acc-contrast .cta-band, html.acc-contrast .marquee { background: #000 !important; --text: #fff; --muted: #fff; }
 html.acc-contrast .g { color: #8a2500 !important; }
+/* אזורים שנשארים כהים בניגודיות גבוהה: טקסט לבן על שחור מלא */
+html.acc-contrast .site-header, html.acc-contrast .hero-panel, html.acc-contrast .sec-dark, html.acc-contrast .site-footer, html.acc-contrast .cta-band, html.acc-contrast .marquee {
+  --text: #fff; --muted: #fff; --body: #fff; --bg: #000; --bg-2: #000; --surface: #000; --surface-2: #000; --border: #fff; --border-2: #fff; --accent-ink: #ffb08f; --cyan: #ffb08f;
+  background: #000 !important; color: #fff;
+}
+html.acc-contrast .site-header .nav-links { background: #000; }
+html.acc-contrast .hero-panel .g, html.acc-contrast .site-header .g, html.acc-contrast .sec-dark .g, html.acc-contrast .cta-band .g, html.acc-contrast .site-footer .g { color: #ffb08f !important; }
+html.acc-contrast .site-header .btn-grad, html.acc-contrast .hero-panel .btn-grad, html.acc-contrast .sec-dark .btn-grad, html.acc-contrast .cta-band .btn-grad { background: #fff !important; color: #000 !important; }
+html.acc-contrast .cine-kicker { color: #fff; background: #000; }
+html.acc-contrast .cine-kicker b { color: #ffb08f; }
+html.acc-contrast .sb-chat, html.acc-contrast .sb-chat * { color: #fff !important; }
 html.acc-contrast .btn-grad, html.acc-contrast .acc-statement { background: #000 !important; color: #fff !important; }
-html.acc-gray body { filter: grayscale(1); }
+/* שכבה מעל העמוד ולא filter על body: filter מנתק position:fixed מהמסך וכפתור הנגישות נעלם לתחתית העמוד */
+html.acc-gray::after { content: ""; position: fixed; inset: 0; z-index: 2147483647; pointer-events: none; -webkit-backdrop-filter: grayscale(1); backdrop-filter: grayscale(1); }
 html.acc-links a { text-decoration: underline !important; text-underline-offset: 3px; outline: 1px dashed currentColor; outline-offset: 2px; }
 html.acc-motion *, html.acc-motion *::before, html.acc-motion *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 html.acc-motion .fx-particles, html.acc-motion .fx-scan, html.acc-motion .fx-cursor, html.acc-motion .hero-grid { display: none !important; }

@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
-const SITE_URL = process.env.GSC_SITE_URL || "https://mcmaorcohen851.github.io/mc-digital/";
+const SITE_URL = process.env.GSC_SITE_URL || "https://mc-digital-iota.vercel.app/";
 const CLIENT = resolve(__dirname, "oauth-client.json");
 const TOKEN = resolve(__dirname, "oauth-token.json");
 

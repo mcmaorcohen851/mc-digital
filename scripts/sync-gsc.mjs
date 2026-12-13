@@ -18,7 +18,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(__dirname, "../dashboard/gsc-data.js");
 
 /* כתובת ה-property ב-Search Console (URL prefix — בדיוק כפי שאומת) */
-const SITE_URL = process.env.GSC_SITE_URL || "https://mcmaorcohen851.github.io/mc-digital/";
+const SITE_URL = process.env.GSC_SITE_URL || "https://mc-digital-iota.vercel.app/";
 /* נתיב קובץ המפתח של חשבון השירות (JSON). אפשר להעביר גם דרך משתנה סביבה. */
 const KEY_FILE = process.env.GSC_KEY_FILE || resolve(__dirname, "service-account.json");
 /* OAuth (ברירת המחדל): הארגון בגוגל חוסם מפתחות לחשבונות שירות, אז מתחברים
