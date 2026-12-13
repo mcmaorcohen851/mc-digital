@@ -646,10 +646,41 @@
     });
   }
 
+  /* ---------- סרטון המותג: טיזר שקט כשבמסך, לחיצה טוענת ומנגנת את המלא ---------- */
+  var brandFilm = document.querySelector("[data-film]");
+  if (brandFilm) {
+    var brandTeaser = brandFilm.querySelector(".film-teaser"), brandFull = null;
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) {
+        var on = es[es.length - 1].isIntersecting;
+        if (brandFull) { if (!on && !document.fullscreenElement) brandFull.pause(); return; }
+        if (reduced) return;
+        if (on) {
+          if (!brandTeaser.src) brandTeaser.src = brandTeaser.getAttribute("data-src");
+          var p = brandTeaser.play(); if (p) p.catch(function () {});
+        } else brandTeaser.pause();
+      }, { threshold: .25 }).observe(brandFilm);
+    }
+    brandFilm.querySelector(".film-play").addEventListener("click", function () {
+      brandFull = document.createElement("video");
+      brandFull.src = brandFilm.getAttribute("data-film");
+      brandFull.poster = brandTeaser.poster; brandFull.controls = true; brandFull.playsInline = true;
+      brandFull.setAttribute("aria-label", "סרטון המותג של MC Digital");
+      brandTeaser.pause(); brandTeaser.remove(); this.remove();
+      brandFilm.appendChild(brandFull); brandFull.focus();
+      var p = brandFull.play(); if (p) p.catch(function () {});
+      if (window.gtag) window.gtag("event", "video_start", { video_title: "pitzuach" });
+      brandFull.addEventListener("ended", function () {
+        if (window.gtag) window.gtag("event", "video_complete", { video_title: "pitzuach" });
+      });
+    });
+  }
+
   /* =========================================================
    * קישורי וואטסאפ — נבנים מהמספר המוגדר למעלה
    * ======================================================= */
   var waText = encodeURIComponent("היי מאור! ראיתי את האתר של MC Digital ואשמח לשמוע פרטים");
+
   document.querySelectorAll("[data-wa]").forEach(function (a) {
     // data-wa="טקסט" — הודעה ייעודית לדף (למשל דף מוצר). ריק = ההודעה הכללית
     var custom = a.getAttribute("data-wa");
