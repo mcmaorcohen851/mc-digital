@@ -111,7 +111,7 @@
       name: "פאנקי מיוזיק — אתר לבית ספר למוזיקה",
       cat: "web", catLabel: "אתר תדמית",
       desc: "הירו מונפש עם תווים שזורמים לקצב, מסלולי לימוד לפי כלי וגיל, וקביעת שיעור ניסיון בלחיצה אחת. מהיר, נגיש ומוכן להעברה לוורדפרס.",
-      img: "assets/img/new/funky-music.jpg", device: "assets/img/new/funky-music-mobile.jpg",
+      img: "assets/img/new/funky-music.jpg",
       alt: "אתר פאנקי מיוזיק — עמוד הבית עם הכותרת 'שיעור אחד. בלי התחייבות.'"
     },
     {
@@ -238,9 +238,9 @@
       html +=
         "<" + tag + attrs + ' class="work-card s-' + (p.size || "sm") + '" data-cat="' + p.cat + '" style="--i:' + (i % 6) + '">' +
           '<div class="work-media"' + (p.bg ? ' style="--m-bg:' + p.bg + '"' : "") + ">" + media + "</div>" +
-          '<span class="work-tag">' + p.catLabel + "</span>" +
-          (p.isNew ? '<span class="work-new">חדש</span>' : "") +
           '<div class="work-body">' +
+            '<div class="work-meta"><span class="work-tag">' + p.catLabel + "</span>" +
+            (p.isNew ? '<span class="work-new">חדש</span>' : "") + "</div>" +
             "<h3>" + p.name + "</h3>" +
             "<p>" + p.desc + "</p>" +
             (p.link ? '<span class="work-link">' + (ext ? "לאתר החי" : "לעמוד הפרויקט") + " ←</span>" : "") +
@@ -389,17 +389,6 @@
     }
   }
 
-  /* רקע תיק העבודות — זום לפי גלילה */
-  var workSec = document.getElementById("work");
-  if (workSec && workSec.querySelector(".work-bg") && !reduced) {
-    window.addEventListener("scroll", function () {
-      var r = workSec.getBoundingClientRect();
-      var v = clamp01((window.innerHeight - r.top) / (window.innerHeight + r.height));
-      workSec.style.setProperty("--wp", v.toFixed(3));
-    }, { passive: true });
-  }
-  function clamp01(v) { return Math.max(0, Math.min(1, v)); }
-
   /* כרטיסי העבודות "מתפוצצים" פנימה מהמרכז */
   var bgrid = document.getElementById("work-grid");
   if (bgrid && "IntersectionObserver" in window && !reduced) {
@@ -420,7 +409,7 @@
       requestAnimationFrame(function () { requestAnimationFrame(function () { bgrid.classList.remove("burst-pre"); }); });
       setTimeout(function () { bgrid.classList.remove("burst-go"); }, 2200);
       bio.disconnect();
-    }, { threshold: 0.15 });
+    }, { threshold: 0, rootMargin: "0px 0px -8% 0px" });
     bio.observe(bgrid);
   }
 
@@ -433,6 +422,7 @@
       filterBar.querySelectorAll(".filter-btn").forEach(function (b) { b.classList.remove("active"); });
       btn.classList.add("active");
       var cat = btn.dataset.cat;
+      grid.classList.toggle("filtered", cat !== "all");
       grid.querySelectorAll(".work-card").forEach(function (card) {
         card.classList.toggle("hidden", cat !== "all" && card.dataset.cat !== cat);
       });
