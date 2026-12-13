@@ -53,6 +53,7 @@ MC Digital הוא סטודיו דיגיטלי המתמחה בהקמת נוכחו
 - [וורדפרס או אתר בקוד — מה עדיף לעסק קטן?](https://mc-digital-iota.vercel.app/blog/wordpress-o-atar-bekod.html): השוואה כנה — מהירות, אבטחה, עלות תחזוקה, עריכה עצמאית וגמישות.
 - [למה האתר שלי לא מופיע בגוגל?](https://mc-digital-iota.vercel.app/blog/lama-atar-lo-mofia-google.html): מדריך אבחון — 9 סיבות נפוצות ואיך לבדוק ולתקן כל אחת.
 - [פיתוח אפליקציה לעסק קטן: כמה זה עולה?](https://mc-digital-iota.vercel.app/blog/pituach-aplikatzia-le-esek-katan-mechir.html): טווחי מחיר, שלבי עבודה וטעויות נפוצות.
+- [אפליקציה או אתר לעסק? מדריך החלטה כולל PWA](https://mc-digital-iota.vercel.app/blog/aplikatzia-o-atar-le-esek.html): השוואת אתר, PWA ואפליקציה בחנויות, דמי Google Play (25$ חד-פעמי) ו-Apple (99$ לשנה), ומבחן החלטה של 5 שאלות.
 - [קמפיין פייסבוק לעסק קטן: המדריך המלא](https://mc-digital-iota.vercel.app/blog/kampein-facebook-le-esek-katan.html): תקציב, קהלים, קריאייטיב AI ומקרה בוחן אמיתי.
 - [בניית חנות אונליין ב-WooCommerce](https://mc-digital-iota.vercel.app/blog/bniyat-hanut-online-woocommerce.html): מדריך שלב-אחר-שלב ומקרה בוחן.
 - [בניית אתר עם AI ב-2026](https://mc-digital-iota.vercel.app/blog/bniyat-atar-im-ai.html): בוני אתרים אוטומטיים מול פיתוח מקצועי שמשלב AI — ההבדל, המגבלות, ואיך לבחור.
