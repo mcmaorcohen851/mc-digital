@@ -18,6 +18,8 @@
 
 **5. GSC:** scripts/service-account.json לא קיים (GSC sync pending).
 
+**6. דיפלוי:** commit 534b37c נדחף ל-main. לפי ה-check-runs ב-GitHub, הריצות build/deploy/report-build-status של GitHub Pages הסתיימו ב-success. בסביבת ההרצה curl ל-mcmaorcohen851.github.io ול-mc-digital-iota.vercel.app נחסם (proxy 403), ולכן לא אומת HTTP 200 באף אחד מהם. על ה-commit אין status או check של Vercel, כלומר Vercel כנראה עדיין לא מחובר לריפו. **IndexNow לא נשלח**, כי ההנחיה היא לשלוח רק אחרי אימות 200 ב-Vercel.
+
 ## 2026-12-13 (ראשון) — קלאסטר: אפליקציה או אתר לעסק (פילר פיתוח אפליקציות)
 ריצת ראשון לפי הרוטציה החדשה (3 ריצות בשבוע, ההנחיות עודכנו ב-12-12). `git status` נקי בתחילת הריצה, ו-origin/main היה מעודכן (commit אחרון: 3a0be9f, תיק עבודות).
 
