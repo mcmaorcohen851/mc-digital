@@ -14,6 +14,10 @@
 
 **3. קבצים:** lastmod 2026-12-17 ל-4 העמודים בשני ה-sitemaps. llms.txt: תיאורי שני המדריכים עודכנו עם המחירים. llms-full.txt נבנה מחדש (42 עמודים). seo/keywords.md: טבלה ל-12-17 + משימות לחמישי הבא. backlinks.md לא שונה.
 
+**4. GSC:** scripts/service-account.json לא קיים (GSC sync pending).
+
+**5. דיפלוי:** commit 59fc556 נדחף ל-main. check-runs של GitHub Pages (build, deploy, report-build-status) הסתיימו ב-success. curl ל-mcmaorcohen851.github.io ול-mc-digital-iota.vercel.app נחסם בפרוקסי של סביבת ההרצה (403), כך ש-HTTP 200 לא אומת באף אחד מהם. על ה-commit אין status או check של Vercel, כלומר Vercel כנראה עדיין לא מחובר לריפו. **IndexNow לא נשלח**, כי שולחים רק אחרי אימות 200 ב-Vercel.
+
 ## 2026-12-15 (שלישי) — קלאסטר: אפליקציה לסידור משמרות (פילר פיתוח אפליקציות)
 ריצת שלישי. הנכס הלינקבילי האחרון (מחולל הצהרת נגישות) פורסם ב-12-06, פחות מ-4 שבועות, ולכן לפי הרוטציה הריצה הזו היא קלאסטר. נבחר פילר האפליקציות, שבו היו רק 2 קלאסטרים (לפילר האוטומציה יש יותר). `git status` נקי בתחילת הריצה.
 
