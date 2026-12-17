@@ -1,6 +1,6 @@
 # MC Digital — תוכנית מילות מפתח (מנוהל ע"י הסוכן mc-digital-seo)
 
-עדכון אחרון: 2026-12-15
+עדכון אחרון: 2026-12-17
 
 ## עקרון: long-tail קודם
 דומיין חדש לא מנצח מונחי ראש ("בניית אתרים") בחודשים הראשונים. מתחילים מזנב ארוך, צוברים סמכות, ומטפסים.
@@ -105,6 +105,16 @@
 | אפליקציה לסידור משמרות / אפליקציה לניהול עובדים לעסק קטן | עסקי-חם | [blog/aplikatzia-sidur-mishmarot-le-esek.html](../blog/aplikatzia-sidur-mishmarot-le-esek.html) | ✅ פורסם 2026-12-15 |
 
 קלאסטרים של פילר האפליקציות עכשיו: pituach-aplikatzia (מחיר), aplikatzia-o-atar (החלטה), aplikatzia-sidur-mishmarot (כלי צוות).
+
+## 2026-12-17 — ריצת אופטימיזציה (חמישי): שדרוג GEO לשני מדריכי המחיר
+| מילת מפתח | יעד באתר | מה שופר |
+|---|---|---|
+| כמה עולה לבנות אתר לעסק 2026 | [blog/kama-ole-livnot-atar-le-esek-2026.html](../blog/kama-ole-livnot-atar-le-esek-2026.html) | title/description עם מספרים, תיבת "בקצרה", טבלת מחירים (5 סוגים) + טבלת עלויות שוטפות, תשובה ישירה מתחת ל-H2, 2 שאלות חדשות (מע"מ, זמן בנייה) |
+| פיתוח אפליקציה לעסק קטן מחיר | [blog/pituach-aplikatzia-le-esek-katan-mechir.html](../blog/pituach-aplikatzia-le-esek-katan-mechir.html) | description, תיבת "בקצרה", טבלת רמות מחיר, שאלה חסרה הוחזרה לתצוגה, שאלה חדשה (דמי חנויות), פירור לחם לפילר |
+| פיתוח אפליקציות לעסקים | app-development.html | title קוצר ל-54 תווים, description עם זמן MVP |
+| קמפיין פייסבוק לעסק קטן | blog/kampein-facebook-le-esek-katan.html | title קוצר ל-59 תווים, description ל-136 עם תקציב יומי |
+
+**לריצת החמישי הבאה:** יישור טקסט FAQ גלוי מול FAQPage JSON-LD (שאלות שמופיעות רק באחד מהם: bot-torim-lemisparot, maarechet-nihul-suita, sefer-brachot-digitali, automatziot-ai-le-asakim, whatsapp-business-tofes-leadim). מועמדים לשדרוג GEO: bniyat-hanut-online-woocommerce וkampein-facebook-le-esek-katan (אין תיבת "בקצרה" ואין טבלה).
 
 ## תור התוכן הבא (שבועות הקרובים — לפי סדר עדיפות)
 | מילת מפתח | Intent | הערות |

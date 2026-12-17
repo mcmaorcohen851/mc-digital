@@ -49,10 +49,10 @@ MC Digital הוא סטודיו דיגיטלי המתמחה בהקמת נוכחו
 
 ## בלוג — מדריכים
 - [הבלוג המלא](https://mc-digital-iota.vercel.app/blog/index.html)
-- [כמה עולה לבנות אתר לעסק ב-2026?](https://mc-digital-iota.vercel.app/blog/kama-ole-livnot-atar-le-esek-2026.html): מחירון מלא לפי סוג אתר.
+- [כמה עולה לבנות אתר לעסק ב-2026?](https://mc-digital-iota.vercel.app/blog/kama-ole-livnot-atar-le-esek-2026.html): טבלת מחירים לפי סוג אתר (דף נחיתה 1,000–3,000 ₪, אתר תדמית 4,000–15,000 ₪, חנות 8,000–35,000 ₪), זמני בנייה ועלויות שוטפות.
 - [וורדפרס או אתר בקוד — מה עדיף לעסק קטן?](https://mc-digital-iota.vercel.app/blog/wordpress-o-atar-bekod.html): השוואה כנה — מהירות, אבטחה, עלות תחזוקה, עריכה עצמאית וגמישות.
 - [למה האתר שלי לא מופיע בגוגל?](https://mc-digital-iota.vercel.app/blog/lama-atar-lo-mofia-google.html): מדריך אבחון — 9 סיבות נפוצות ואיך לבדוק ולתקן כל אחת.
-- [פיתוח אפליקציה לעסק קטן: כמה זה עולה?](https://mc-digital-iota.vercel.app/blog/pituach-aplikatzia-le-esek-katan-mechir.html): טווחי מחיר, שלבי עבודה וטעויות נפוצות.
+- [פיתוח אפליקציה לעסק קטן: כמה זה עולה?](https://mc-digital-iota.vercel.app/blog/pituach-aplikatzia-le-esek-katan-mechir.html): MVP מכ-25,000 ₪ תוך 3–8 שבועות, טבלת רמות מחיר, דמי חנויות האפליקציות וטעויות נפוצות.
 - [אפליקציה או אתר לעסק? מדריך החלטה כולל PWA](https://mc-digital-iota.vercel.app/blog/aplikatzia-o-atar-le-esek.html): השוואת אתר, PWA ואפליקציה בחנויות, דמי Google Play (25$ חד-פעמי) ו-Apple (99$ לשנה), ומבחן החלטה של 5 שאלות.
 - [אפליקציה לסידור משמרות וניהול עובדים לעסק קטן](https://mc-digital-iota.vercel.app/blog/aplikatzia-sidur-mishmarot-le-esek.html): מתי כלי משמרות משתלם, מערכת מדף מול פיתוח בהתאמה אישית (טבלת השוואה), פיצ'רים ל-MVP, MVP תוך 3-8 שבועות ודוגמאות אמיתיות מתיק העבודות.
 - [קמפיין פייסבוק לעסק קטן: המדריך המלא](https://mc-digital-iota.vercel.app/blog/kampein-facebook-le-esek-katan.html): תקציב, קהלים, קריאייטיב AI ומקרה בוחן אמיתי.
