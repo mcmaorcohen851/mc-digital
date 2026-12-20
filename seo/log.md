@@ -1,5 +1,24 @@
 # MC Digital — יומן SEO (מנוהל ע"י הסוכן mc-digital-seo)
 
+## 2026-12-20 (ראשון) — קלאסטר: איך מעלים אפליקציה ל-Google Play ול-App Store (פילר פיתוח אפליקציות)
+ריצת ראשון. `git status` נקי בתחילת הריצה. נבחר הפריט הראשון בתור, שהוא גם בפילר עם הכי מעט קלאסטרים (פיתוח אפליקציות, היו 3).
+
+**1. אודיט טכני (סקריפט Node, לפני ואחרי):** 43 עמודי HTML (בלי קובץ האימות של גוגל). כל JSON-LD עובר JSON.parse, H1 יחיד, אין github.io ב-head, ב-sitemaps או ב-llms.txt, analytics.js בכל העמודים, 0 קישורים פנימיים שבורים, כל ה-loc ב-sitemap קיימים. sitemap.xml ו-sitemap-mc.xml זהים. סיומות שורה: כל קובץ נשמר בסיומת הקיימת שלו (`git ls-files --eol`: קבצי HTML ב-LF, llms-full.txt ב-CRLF, אפס המרות). לא נמצאו תקלות לתיקון.
+
+**2. תוכן חדש:** `blog/haalaat-aplikatzia-google-play-app-store.html` — "איך מעלים אפליקציה ל-Google Play ול-App Store". כ-1,750 מילים (כולל FAQ). title באורך 54 תווים, description באורך 146. כולל: תיבת "בקצרה", פסקת תשובה ישירה מתחת לכל H2, רשימת הכנות, טבלה: חשבון אישי מול ארגוני, טבלה: Google Play מול App Store (7 שורות), שלבים ממוספרים לכל חנות, סיבות דחייה, טבלת לוח זמנים להשקה, PWA כחלופה, cta-band, 6 שאלות נפוצות (גלויות + FAQPage, נוצרו מאותו מקור ולכן הטקסט זהה), BlogPosting + FAQPage + BreadcrumbList עם הפניה ל-#person ו-#business, byline מ-2026-12-20.
+- **עובדות ומקורות (נבדקו בחיפוש בריצה, והמקור מצוין בגוף העמוד):** 25$ חד-פעמי ל-Google Play ו-99$ לשנה ל-Apple (עמודי ההרשמה הרשמיים). בדיקה סגורה עם 12 בודקים ל-14 יום לחשבונות אישיים שנפתחו אחרי 13.11.2023 (מרכז העזרה של Google Play, answer 14151465). יעד הבדיקה של Apple: 50% מההגשות תוך 24 שעות ו-90% תוך 48 שעות (עמוד העזרה של App Review). מ-31.8.2026 אפליקציות חדשות ועדכונים צריכים לטרגט Android 16 / API 36 (מדיניות Google Play). לא הומצאו מחירי עבודה. "2–4 שבועות" להשקה הוא הערכת תכנון שנגזרת מ-14 הימים של הבדיקה הסגורה ומיעד הבדיקה, ומוצגת כהערכה. דברים שמקורם רק בבלוגים (איפוס ספירת 14 הימים וכו') לא נכללו.
+
+**3. קישוריות פנימית:**
+- **יוצא:** לפילר app-development.html 5 פעמים (פירור לחם, פתיחה, סקשן "מי מעלה", כפתור CTA, פוטר), לאחים pituach-aplikatzia (בגוף + כרטיס), aplikatzia-o-atar (בגוף + כרטיס), aplikatzia-sidur-mishmarot (בגוף + כרטיס). אנקורים שונים זה מזה.
+- **נכנס:** app-development.html: כרטיס רביעי בסקשן "מדריכים לפני שמתחילים" + קישור הקשרי בשלב "השקה" בתהליך העבודה ("מה כולל תהליך ההעלאה לחנויות"). blog/pituach-aplikatzia-le-esek-katan-mechir.html ו-blog/aplikatzia-o-atar-le-esek.html: משפט עם קישור בתשובת ה-FAQ על דמי החנויות (אותו משפט בלי הקישור נוסף גם ל-FAQPage JSON-LD) + כרטיס במאמרים קשורים. dateModified ו-time עודכנו ל-12-20. blog/index.html: כרטיס + ItemList position 18.
+- **פוטר (סקריפט, 43 עמודים):** נוסף "העלאה לחנויות" אחרי "סידור משמרות" בכל העמודים עם footer-links. נבדק שהקישור נכנס בתוך nav הפוטר בכל העמודים.
+
+**4. קבצים:** sitemap.xml ו-sitemap-mc.xml: כתובת חדשה (0.7, 2026-12-20), ו-lastmod 12-20 ל-app-development, blog/index ושני המאמרים האחים. llms.txt: שורה חדשה בסקשן הבלוג. llms-full.txt נבנה מחדש (43 עמודים). seo/keywords.md: טבלה ל-12-20, הפריט הוסר מהתור, ונוספו 2 רעיונות (D-U-N-S, ASO). backlinks.md לא שונה, כי אין פעולה מאומתת חדשה.
+
+**5. GSC:** scripts/service-account.json לא קיים (GSC sync pending).
+
+**6. דיפלוי:** commit 62ef9e0 נדחף ל-main. ב-check-runs של GitHub, הריצות build/deploy/report-build-status של GitHub Pages הסתיימו ב-success. curl ל-mcmaorcohen851.github.io ול-mc-digital-iota.vercel.app נחסם בפרוקסי של סביבת ההרצה (403), וגם WebFetch לא הצליח להגיע לכתובת של Vercel, כך ש-HTTP 200 לא אומת באף אחד מהם. על ה-commit אין status או check של Vercel, כלומר Vercel כנראה עדיין לא מחובר לריפו. **IndexNow לא נשלח**, כי שולחים רק אחרי אימות 200 ב-Vercel.
+
 ## 2026-12-17 (חמישי) — ריצת אופטימיזציה: שדרוג GEO למדריכי המחיר של אתרים ואפליקציות
 ריצת החמישי הראשונה ברוטציה החדשה, בלי עמודים חדשים. `git status` נקי בתחילת הריצה. scripts/service-account.json לא קיים, ולכן **GSC sync pending**: הבחירה נעשתה בלי נתוני חשיפות, לפי חשיבות מסחרית ולפי מה שחסר בעמוד (אודיט GEO אוטומטי: answer-box / טבלה / FAQ / byline).
 
