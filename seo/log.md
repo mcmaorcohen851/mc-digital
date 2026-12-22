@@ -17,6 +17,8 @@
 
 **5. GSC:** scripts/service-account.json לא קיים (GSC sync pending).
 
+**6. דיפלוי:** commit 8d79c79 נדחף ל-main. ב-check-runs של GitHub, הריצות build/deploy/report-build-status של GitHub Pages הסתיימו ב-success. curl ל-mcmaorcohen851.github.io ול-mc-digital-iota.vercel.app נחסם בפרוקסי של סביבת ההרצה (403), ולכן HTTP 200 לא אומת באף אחד מהם. גם על ה-commit הזה אין status או check של Vercel (פעם רביעית ברצף), כלומר Vercel כנראה לא מחובר לריפו. **IndexNow לא נשלח**, כי שולחים רק אחרי אימות 200 ב-Vercel.
+
 ## 2026-12-20 (ראשון) — קלאסטר: איך מעלים אפליקציה ל-Google Play ול-App Store (פילר פיתוח אפליקציות)
 ריצת ראשון. `git status` נקי בתחילת הריצה. נבחר הפריט הראשון בתור, שהוא גם בפילר עם הכי מעט קלאסטרים (פיתוח אפליקציות, היו 3).
 
