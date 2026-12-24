@@ -147,3 +147,12 @@
 
 ## מעקב דירוגים
 לאחר חיבור Google Search Console (service account) לסנכרון אוטומטי — לרשום כאן אחת לשבוע: מילה → מיקום → שינוי. עד אז: לבדוק ידנית ב-Search Console → ביצועים → שאילתות, ולעדכן כאן את המילים שכבר מקבלות חשיפות/קליקים כדי לכוון את תוכן ההמשך.
+
+## 2026-12-24 — ריצת אופטימיזציה (חמישי): יישור FAQ בכל האתר + שדרוג GEO לפייסבוק ול-WooCommerce
+| מילת מפתח | יעד באתר | מה שופר |
+|---|---|---|
+| קמפיין פייסבוק לעסק קטן | [blog/kampein-facebook-le-esek-katan.html](../blog/kampein-facebook-le-esek-katan.html) | תיבת "בקצרה", טבלת קידום פוסט מול מנהל המודעות, טבלת עלות ללקוח משלם (להמחשה), תשובה ישירה מתחת ל-H2, 2 שאלות חדשות, קישור ל-paid-campaigns |
+| בניית חנות אונליין WooCommerce | [blog/bniyat-hanut-online-woocommerce.html](../blog/bniyat-hanut-online-woocommerce.html) | title/description חדשים עם מחיר וזמן, תיבת "בקצרה", טבלת WooCommerce/Shopify/מותאם, טבלת "מה מייקר חנות", 2 שאלות חדשות, קישור למחשבון ולמדריך המחירים |
+| (טכני, כל האתר) | 21 עמודים עם FAQ | FAQPage JSON-LD זהה עכשיו לטקסט הגלוי בכל עמוד; 4 עמודים עם FAQPage בלי FAQ גלוי קיבלו סקשן גלוי; 4 עמודי שירות קיבלו FAQPage |
+
+**לריצת החמישי הבאה:** מועמדים לשדרוג GEO: wordpress-o-atar-bekod, seo-mekomi-taut-nefotzot, lama-atar-lo-mofia-google (לבדוק תיבת "בקצרה" וטבלה). להריץ שוב את בדיקת ה-FAQ (גלוי = JSON-LD) אחרי כל עריכה.

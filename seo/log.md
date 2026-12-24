@@ -1,5 +1,25 @@
 # MC Digital — יומן SEO (מנוהל ע"י הסוכן mc-digital-seo)
 
+## 2026-12-24 (חמישי) — ריצת אופטימיזציה: יישור FAQ בכל האתר + שדרוג GEO לפייסבוק ול-WooCommerce
+ריצת חמישי, בלי עמודים חדשים. `git status` נקי בתחילת הריצה. scripts/service-account.json לא קיים, ולכן **GSC sync pending**: הבחירה נעשתה לפי המשימות שנרשמו ב-keywords.md ב-12-17.
+
+**1. אודיט טכני (סקריפט Node, לפני ואחרי):** 46 קבצי HTML. כל JSON-LD עובר JSON.parse (חוץ מ-schema-generator.html, false positive ידוע), H1 יחיד, אין github.io ב-head/sitemaps/llms.txt, analytics.js בכל העמודים, 0 קישורים פנימיים שבורים (מלבד dashboard/gsc-data.js הידוע, ב-gitignore), sitemap.xml זהה ל-sitemap-mc.xml. **הבדיקה הורחבה השנה להשוואת FAQ גלוי מול FAQPage, כולל טקסט התשובה**, ומצאה פערים ב-21 עמודים:
+- 4 עמודים עם FAQPage JSON-LD **בלי FAQ גלוי בכלל** (machshevon-alut-atar, machshevon-roi-automatzia, negishut-generator, blog/bniyat-atar-im-ai). זה מנוגד להנחיות של גוגל (סימון חייב להופיע בעמוד). נוסף סקשן "שאלות נפוצות" גלוי עם אותו טקסט בדיוק.
+- 13 עמודים שבהם נוסח התשובות או השאלות ב-JSON-LD שונה מהטקסט הגלוי (כולל הפילרים bniyat-atarim-le-asakim ו-automatziot-ai-le-asakim, faq.html, bot-torim-lemisparot, maarechet-nihul-suita, sefer-brachot-digitali, whatsapp-business-tofes-leadim ועוד). ה-JSON-LD נבנה מחדש מתוך הטקסט הגלוי, שהוא המקור. שאלות שהיו רק ב-JSON-LD ולא בעמוד הוסרו מה-JSON-LD.
+- 4 עמודי שירות עם FAQ גלוי בלי FAQPage (website-design, ecommerce-stores, paid-campaigns, ai-automation): נוסף FAQPage ל-@graph הקיים.
+- השינוי בוצע בסקריפט שמחליף רק את מערך mainEntity, כך ששאר בלוקי ה-JSON-LD לא שונו. אחרי השינוי: 0 פערים.
+
+**2. שדרוג GEO (2 מאמרים):**
+- `blog/kampein-facebook-le-esek-katan.html` (כ-1,540 מילים): תיבת "בקצרה" (30–50 ₪ ליום, שבוע-שבועיים לפניות ראשונות, 3–4 שבועות ליציבות, הכול כבר כתוב בעמוד). סקשן H2 חדש "קידום פוסט מול קמפיין במנהל המודעות" עם טבלה (6 קריטריונים). הדוגמה הקיימת של 40 ₪ מול 15 ₪ לפנייה הפכה לטבלת עלות ללקוח משלם (120 ₪ מול 300 ₪), עם ציון מפורש שהמספרים להמחשה ולא תוצאות לקוח. נוספו פסקאות תשובה ישירה מתחת ל-3 כותרות H2. FAQ: 2 שאלות חדשות (קידום פוסט מול מנהל מודעות, פיקסל), עכשיו 6. קישור חדש ל-paid-campaigns.html. dateModified ו-time עודכנו ל-2026-12-24.
+- `blog/bniyat-hanut-online-woocommerce.html` (כ-1,430 מילים): title חדש "בניית חנות אונליין ב-WooCommerce: מחיר ושלבים" (58 תווים, היה 64), description חדש (133 תווים, היה 158) עם מחיר וזמן. תיבת "בקצרה", טבלת השוואה WooCommerce/Shopify/פיתוח מותאם (6 קריטריונים, בלי מחירי מנוי ספציפיים של Shopify), טבלת "מה מייקר חנות" (5 גורמים), תשובה ישירה מתחת ל-5 כותרות H2. הטווח 8,000–35,000 ₪ ו-3–6 שבועות לקוחים מהטבלה הקיימת ב-kama-ole-livnot-atar ובפילר. FAQ: תשובת המחיר כוללת עכשיו טווח, ונוספו 2 שאלות (זמן בנייה, האם WooCommerce עולה כסף), עכשיו 6. קישורים חדשים למחשבון עלות האתר ולמדריך המחירים. dateModified ו-time עודכנו ל-2026-12-24.
+- `blog/bniyat-atar-im-ai.html`: FAQ גלוי חדש (ראו למעלה), ולכן dateModified ו-time עודכנו ל-2026-12-24.
+
+**3. קישוריות פנימית:** קישור נכנס חדש ל-bniyat-hanut-online-woocommerce מתוך blog/wordpress-o-atar-bekod.html (אנקור "מדריך חנות וורדפרס לעסק קטן"). יוצאים חדשים: פייסבוק ← paid-campaigns.html; WooCommerce ← machshevon-alut-atar.html ו-kama-ole-livnot-atar.
+
+**4. קבצים:** lastmod 2026-12-24 ל-24 הכתובות שהשתנו בשני ה-sitemaps. llms.txt: תיאורי שני המאמרים עודכנו עם המספרים. llms-full.txt נבנה מחדש (44 עמודים). seo/keywords.md: טבלה ל-12-24 ומשימות לחמישי הבא. backlinks.md לא שונה, כי אין פעולה מאומתת חדשה. סיומות שורה: כל קובץ נשמר בסיומת הקיימת שלו (27 LF, llms-full.txt CRLF, אפס המרות).
+
+**5. GSC:** scripts/service-account.json לא קיים (GSC sync pending).
+
 ## 2026-12-22 (שלישי) — קלאסטר: Zapier, Make או n8n (פילר אוטומציה ובוטים)
 ריצת שלישי. `git status` נקי בתחילת הריצה. הנכס הלינקבילי האחרון (מחולל הצהרת נגישות) פורסם ב-12-06, לפני 16 יום, כלומר בתוך חלון 4 השבועות — ולכן קלאסטר ולא נכס. נבחר פילר האוטומציה (automatziot-ai-le-asakim.html), כי יש בו הכי מעט קלאסטרים ייעודיים (היה רק bot-whatsapp-esek-katan-mechir; בפילר האפליקציות יש 4). הנושא נבחר כהרחבה של סקשן "No-Code מול פיתוח מותאם" בפילר, בלי חפיפה עם מדריך חיבור הוואטסאפ ועם מדריך מחיר הבוט.
 
