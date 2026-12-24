@@ -20,6 +20,8 @@
 
 **5. GSC:** scripts/service-account.json לא קיים (GSC sync pending).
 
+**6. דיפלוי:** commit 1842f03 נדחף ל-main. ב-check-runs של GitHub, הריצות build/deploy/report-build-status של GitHub Pages הסתיימו ב-success. curl ל-mcmaorcohen851.github.io ול-mc-digital-iota.vercel.app נחסם בפרוקסי של סביבת ההרצה (403), ולכן HTTP 200 לא אומת באף אחד מהם. על ה-commit אין status או check של Vercel, כלומר Vercel כנראה עדיין לא מחובר לריפו. **IndexNow לא נשלח**, כי שולחים רק אחרי אימות 200 ב-Vercel.
+
 ## 2026-12-22 (שלישי) — קלאסטר: Zapier, Make או n8n (פילר אוטומציה ובוטים)
 ריצת שלישי. `git status` נקי בתחילת הריצה. הנכס הלינקבילי האחרון (מחולל הצהרת נגישות) פורסם ב-12-06, לפני 16 יום, כלומר בתוך חלון 4 השבועות — ולכן קלאסטר ולא נכס. נבחר פילר האוטומציה (automatziot-ai-le-asakim.html), כי יש בו הכי מעט קלאסטרים ייעודיים (היה רק bot-whatsapp-esek-katan-mechir; בפילר האפליקציות יש 4). הנושא נבחר כהרחבה של סקשן "No-Code מול פיתוח מותאם" בפילר, בלי חפיפה עם מדריך חיבור הוואטסאפ ועם מדריך מחיר הבוט.
 
