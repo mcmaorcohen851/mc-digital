@@ -15,6 +15,8 @@
 
 **5. באקלינקים:** אין שינוי. כל הפריטים הפתוחים ב-backlinks.md דורשים חשבון אישי של מאור.
 
+**6. דיפלוי:** commit c5e7377 נדחף ל-main. ב-check-runs של GitHub, הריצות build/deploy/report-build-status של GitHub Pages הסתיימו ב-success (דיפלוי github-pages נוצר ב-07:13 UTC). curl ל-mcmaorcohen851.github.io, ל-mc-digital-iota.vercel.app ול-api.indexnow.org נחסם בפרוקסי של סביבת ההרצה (403 connect_rejected), ולכן HTTP 200 לא אומת באף אחד מהם. על ה-commit אין status או check של Vercel, כלומר Vercel כנראה עדיין לא מחובר לריפו. **IndexNow לא נשלח**, כי שולחים רק אחרי אימות 200 ב-Vercel. כדי שהריצות יוכלו לאמת ולשלוח, צריך להוסיף את שלושת הדומיינים ל-Allowed domains בהגדרות ה-Network access של סביבת הענן.
+
 ## 2026-12-24 (חמישי) — ריצת אופטימיזציה: יישור FAQ בכל האתר + שדרוג GEO לפייסבוק ול-WooCommerce
 ריצת חמישי, בלי עמודים חדשים. `git status` נקי בתחילת הריצה. scripts/service-account.json לא קיים, ולכן **GSC sync pending**: הבחירה נעשתה לפי המשימות שנרשמו ב-keywords.md ב-12-17.
 
