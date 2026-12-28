@@ -1,0 +1,26 @@
+{
+  "redirects": [
+    {
+      "source": "/((?!google[0-9a-f]+\\.html).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "mc-digital-iota.vercel.app"
+        }
+      ],
+      "destination": "https://mc-digital.co.il/$1",
+      "statusCode": 301
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.mc-digital.co.il"
+        }
+      ],
+      "destination": "https://mc-digital.co.il/$1",
+      "statusCode": 301
+    }
+  ]
+}

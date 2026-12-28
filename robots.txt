@@ -38,7 +38,7 @@ User-agent: Bingbot
 Allow: /
 
 # מפת אתר + קובץ הנחיות ל-AI
-Sitemap: https://mc-digital-iota.vercel.app/sitemap.xml
-Sitemap: https://mc-digital-iota.vercel.app/sitemap-mc.xml
-# LLM guide: https://mc-digital-iota.vercel.app/llms.txt
-# LLM full text: https://mc-digital-iota.vercel.app/llms-full.txt
+Sitemap: https://mc-digital.co.il/sitemap.xml
+Sitemap: https://mc-digital.co.il/sitemap-mc.xml
+# LLM guide: https://mc-digital.co.il/llms.txt
+# LLM full text: https://mc-digital.co.il/llms-full.txt

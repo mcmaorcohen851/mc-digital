@@ -3,7 +3,7 @@
 // הרצה מתיקיית השורש: node scripts/build-llms-full.mjs
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 
-const BASE = "https://mc-digital-iota.vercel.app/";
+const BASE = "https://mc-digital.co.il/";
 const sitemap = readFileSync("sitemap.xml", "utf8");
 const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 

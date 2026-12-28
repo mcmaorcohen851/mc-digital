@@ -1,12 +1,12 @@
 # MC Digital — הטקסט המלא של האתר
 
 > סטודיו דיגיטלי ישראלי בהובלת מאור כהן: בניית אתרים, אפליקציות, חנויות אונליין, קמפיינים ממומנים ואוטומציות AI לעסקים.
-> מקור: https://mc-digital-iota.vercel.app/ · גרסה מקוצרת: https://mc-digital-iota.vercel.app/llms.txt · עודכן: 2026-12-27
+> מקור: https://mc-digital.co.il/ · גרסה מקוצרת: https://mc-digital.co.il/llms.txt · עודכן: 2026-12-27
 
 ---
 
 ## סטודיו דיגיטלי לעסקים — אתרים, אפליקציות ו-AI | MC Digital
-URL: https://mc-digital-iota.vercel.app/
+URL: https://mc-digital.co.il/
 
 סטודיו דיגיטלי · בניית אתרים · אפליקציות · AI · פיצוח עסקים
 זמינים לפרויקטים חדשים
@@ -147,7 +147,7 @@ URL: https://mc-digital-iota.vercel.app/
 ---
 
 ## בניית אתרים לעסקים — מדריך הקמת אתר 2026 | MC Digital
-URL: https://mc-digital-iota.vercel.app/bniyat-atarim-le-asakim.html
+URL: https://mc-digital.co.il/bniyat-atarim-le-asakim.html
 
 ביתבניית אתרים לעסקים — המדריך המלא
 
@@ -304,7 +304,7 @@ Google Business Profile, NAP וציטוטים — מה מונע הופעה ב"ל
 ---
 
 ## אוטומציה ובוטים לעסקים — המדריך המלא 2026 | MC Digital
-URL: https://mc-digital-iota.vercel.app/automatziot-ai-le-asakim.html
+URL: https://mc-digital.co.il/automatziot-ai-le-asakim.html
 
 ביתאוטומציה ובוטים לעסקים — המדריך המלא
 
@@ -449,7 +449,7 @@ no-code מהיר וזול לבדיקת רעיון או אוטומציה פשוט
 ---
 
 ## בניית אתר תדמית לעסק — מהיר, מעוצב ומקדם בגוגל | MC Digital
-URL: https://mc-digital-iota.vercel.app/website-design.html
+URL: https://mc-digital.co.il/website-design.html
 
 ביתבניית אתרים
 
@@ -490,7 +490,7 @@ URL: https://mc-digital-iota.vercel.app/website-design.html
 ---
 
 ## פיתוח אפליקציות לעסקים — אנדרואיד ואייפון | MC Digital
-URL: https://mc-digital-iota.vercel.app/app-development.html
+URL: https://mc-digital.co.il/app-development.html
 
 ביתפיתוח אפליקציות
 
@@ -554,7 +554,7 @@ MVP ממוקד — בין 3 ל-8 שבועות. אפליקציה מלאה עם צ
 ---
 
 ## בניית חנות אונליין — חנות וירטואלית שמוכרת 24/7 | MC Digital
-URL: https://mc-digital-iota.vercel.app/ecommerce-stores.html
+URL: https://mc-digital.co.il/ecommerce-stores.html
 
 ביתחנויות אונליין
 
@@ -595,7 +595,7 @@ URL: https://mc-digital-iota.vercel.app/ecommerce-stores.html
 ---
 
 ## קמפיינים ממומנים בפייסבוק ואינסטגרם לעסקים קטנים | MC Digital
-URL: https://mc-digital-iota.vercel.app/paid-campaigns.html
+URL: https://mc-digital.co.il/paid-campaigns.html
 
 ביתקמפיינים ממומנים
 
@@ -633,7 +633,7 @@ URL: https://mc-digital-iota.vercel.app/paid-campaigns.html
 ---
 
 ## אוטומציות AI לעסקים — לחסוך שעות עבודה כל שבוע | MC Digital
-URL: https://mc-digital-iota.vercel.app/ai-automation.html
+URL: https://mc-digital.co.il/ai-automation.html
 
 ביתאוטומציות AI
 
@@ -675,7 +675,7 @@ URL: https://mc-digital-iota.vercel.app/ai-automation.html
 ---
 
 ## מחשבון עלות בניית אתר — הערכת מחיר מיידית | MC Digital
-URL: https://mc-digital-iota.vercel.app/machshevon-alut-atar.html
+URL: https://mc-digital.co.il/machshevon-alut-atar.html
 
 ביתמחשבון עלות אתר
 
@@ -709,7 +709,7 @@ URL: https://mc-digital-iota.vercel.app/machshevon-alut-atar.html
 ---
 
 ## מחשבון ROI לאוטומציה — זמן החזר השקעה | MC Digital
-URL: https://mc-digital-iota.vercel.app/machshevon-roi-automatzia.html
+URL: https://mc-digital.co.il/machshevon-roi-automatzia.html
 
 ביתמחשבון ROI לאוטומציה
 
@@ -746,7 +746,7 @@ URL: https://mc-digital-iota.vercel.app/machshevon-roi-automatzia.html
 ---
 
 ## מחולל Schema בעברית — JSON-LD לעסקים בחינם | MC Digital
-URL: https://mc-digital-iota.vercel.app/schema-generator.html
+URL: https://mc-digital.co.il/schema-generator.html
 
 ביתמחולל Schema
 
@@ -772,7 +772,7 @@ URL: https://mc-digital-iota.vercel.app/schema-generator.html
 ---
 
 ## מחולל הצהרת נגישות לאתר עסקי — טיוטה חינם | MC Digital
-URL: https://mc-digital-iota.vercel.app/negishut-generator.html
+URL: https://mc-digital.co.il/negishut-generator.html
 
 ביתמחולל הצהרת נגישות
 
@@ -810,7 +810,7 @@ URL: https://mc-digital-iota.vercel.app/negishut-generator.html
 ---
 
 ## תיק עבודות — אתרים, אפליקציות וקמפיינים שבנינו | MC Digital
-URL: https://mc-digital-iota.vercel.app/portfolio.html
+URL: https://mc-digital.co.il/portfolio.html
 
 ביתתיק עבודות
 
@@ -831,7 +831,7 @@ URL: https://mc-digital-iota.vercel.app/portfolio.html
 ---
 
 ## שאלות ותשובות — בניית אתרים, אפליקציות וקידום | MC Digital
-URL: https://mc-digital-iota.vercel.app/faq.html
+URL: https://mc-digital.co.il/faq.html
 
 ביתשאלות ותשובות
 
@@ -876,7 +876,7 @@ MVP ממוקד מתחיל ברמת מחיר של פרויקט אינטרנט ג�
 ---
 
 ## בלוג — מדריכים לבניית אתרים, אפליקציות ושיווק דיגיטלי | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/index.html
+URL: https://mc-digital.co.il/blog/index.html
 
 ביתבלוג
 
@@ -949,7 +949,7 @@ Google Business Profile, עקביות NAP, ציטוטים וביקורות — �
 ---
 
 ## כמה עולה לבנות אתר לעסק ב-2026? טבלת מחירים | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/kama-ole-livnot-atar-le-esek-2026.html
+URL: https://mc-digital.co.il/blog/kama-ole-livnot-atar-le-esek-2026.html
 
 ביתבלוגכמה עולה לבנות אתר לעסק ב-2026
 
@@ -1055,7 +1055,7 @@ Google Business Profile, NAP וציטוטים — מה מונע הופעה ב"ל
 ---
 
 ## וורדפרס או אתר בקוד — מה עדיף לעסק קטן ב-2026? | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/wordpress-o-atar-bekod.html
+URL: https://mc-digital.co.il/blog/wordpress-o-atar-bekod.html
 
 ביתבלוגוורדפרס או אתר בקוד
 
@@ -1143,7 +1143,7 @@ URL: https://mc-digital-iota.vercel.app/blog/wordpress-o-atar-bekod.html
 ---
 
 ## למה האתר שלי לא מופיע בגוגל? 9 סיבות נפוצות ואיך לתקן | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/lama-atar-lo-mofia-google.html
+URL: https://mc-digital.co.il/blog/lama-atar-lo-mofia-google.html
 
 ביתבלוגלמה האתר שלי לא מופיע בגוגל
 
@@ -1241,7 +1241,7 @@ Google Business Profile, NAP וציטוטים — מה מונע הופעה ב"ל
 ---
 
 ## פיתוח אפליקציה לעסק קטן: כמה זה עולה ב-2026? | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/pituach-aplikatzia-le-esek-katan-mechir.html
+URL: https://mc-digital.co.il/blog/pituach-aplikatzia-le-esek-katan-mechir.html
 
 ביתפיתוח אפליקציותפיתוח אפליקציה לעסק קטן
 
@@ -1352,7 +1352,7 @@ MVP ממוקד — לרוב בין 3 ל-8 שבועות, תלוי בהיקף. א�
 ---
 
 ## קמפיין פייסבוק לעסק קטן: מדריך מלא + מקרה בוחן | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/kampein-facebook-le-esek-katan.html
+URL: https://mc-digital.co.il/blog/kampein-facebook-le-esek-katan.html
 
 ביתבלוגקמפיין פייסבוק לעסק קטן
 
@@ -1464,7 +1464,7 @@ URL: https://mc-digital-iota.vercel.app/blog/kampein-facebook-le-esek-katan.html
 ---
 
 ## כמה עולה קמפיין פייסבוק לחודש לעסק קטן? | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/kampein-facebook-mechir-chodshi.html
+URL: https://mc-digital.co.il/blog/kampein-facebook-mechir-chodshi.html
 
 ביתבלוגכמה עולה קמפיין פייסבוק לחודש
 
@@ -1556,7 +1556,7 @@ URL: https://mc-digital-iota.vercel.app/blog/kampein-facebook-mechir-chodshi.htm
 ---
 
 ## בניית חנות אונליין ב-WooCommerce: מחיר ושלבים | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/bniyat-hanut-online-woocommerce.html
+URL: https://mc-digital.co.il/blog/bniyat-hanut-online-woocommerce.html
 
 ביתבלוגבניית חנות אונליין ב-WooCommerce
 
@@ -1671,7 +1671,7 @@ WooCommerce (על גבי וורדפרס) נותן שליטה מלאה בקוד �
 ---
 
 ## בניית אתר עם AI ב-2026 — מתי זה מספיק לעסק? | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/bniyat-atar-im-ai.html
+URL: https://mc-digital.co.il/blog/bniyat-atar-im-ai.html
 
 ביתבלוגבניית אתר עם AI
 
@@ -1775,7 +1775,7 @@ URL: https://mc-digital-iota.vercel.app/blog/bniyat-atar-im-ai.html
 ---
 
 ## חיבור וואטסאפ ביזנס לאתר — 3 שיטות לטופס לידים | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/whatsapp-business-tofes-leadim.html
+URL: https://mc-digital.co.il/blog/whatsapp-business-tofes-leadim.html
 
 ביתבלוגחיבור וואטסאפ ביזנס
 
@@ -1863,7 +1863,7 @@ WhatsApp Business API רשמי — חיבור תכנותי דרך Meta שמאפ�
 ---
 
 ## בוט וואטסאפ לעסק קטן — כמה זה עולה ב-2026? | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/bot-whatsapp-esek-katan-mechir.html
+URL: https://mc-digital.co.il/blog/bot-whatsapp-esek-katan-mechir.html
 
 ביתבלוגבוט וואטסאפ לעסק קטן — כמה זה עולה
 
@@ -1957,7 +1957,7 @@ URL: https://mc-digital-iota.vercel.app/blog/bot-whatsapp-esek-katan-mechir.html
 ---
 
 ## SEO מקומי לעסק — 7 טעויות שעולות לקוחות | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/seo-mekomi-taut-nefotzot.html
+URL: https://mc-digital.co.il/blog/seo-mekomi-taut-nefotzot.html
 
 ביתבלוגSEO מקומי לעסק בישראל — 7 טעויות נפוצות
 
@@ -2046,7 +2046,7 @@ NAP הוא קיצור של Name, Address, Phone — שם העסק, כתובת (�
 ---
 
 ## בניית אתר תדמית מהיר — כמה זמן זה לוקח? | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/atar-tadmit-mahir.html
+URL: https://mc-digital.co.il/blog/atar-tadmit-mahir.html
 
 ביתבלוגבניית אתר תדמית מהיר לעסק
 
@@ -2130,7 +2130,7 @@ URL: https://mc-digital-iota.vercel.app/blog/atar-tadmit-mahir.html
 ---
 
 ## דף נחיתה לעסק קטן — כמה זה עולה ב-2026? | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/daf-nechita-le-esek-katan-mechir.html
+URL: https://mc-digital.co.il/blog/daf-nechita-le-esek-katan-mechir.html
 
 ביתבלוגדף נחיתה לעסק קטן — מחיר
 
@@ -2216,7 +2216,7 @@ URL: https://mc-digital-iota.vercel.app/blog/daf-nechita-le-esek-katan-mechir.ht
 ---
 
 ## קידום אתר בגוגל לעסק קטן — בעצמך או מקצועי? | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/kidum-atar-atzmi-mul-miktzoi.html
+URL: https://mc-digital.co.il/blog/kidum-atar-atzmi-mul-miktzoi.html
 
 ביתבלוגקידום אתר בגוגל — בעצמך או מקצועי
 
@@ -2310,7 +2310,7 @@ Google Business Profile, NAP וציטוטים — מה מונע הופעה ב"ל
 ---
 
 ## אודות MC Digital — סטודיו דיגיטלי מבוסס AI לעסקים | מאור כהן
-URL: https://mc-digital-iota.vercel.app/about.html
+URL: https://mc-digital.co.il/about.html
 
 ביתאודות
 
@@ -2342,7 +2342,7 @@ MC Digital — פיתוח מקצועי בכוח של AI. בהובלת מאור �
 ---
 
 ## הצהרת נגישות | MC Digital
-URL: https://mc-digital-iota.vercel.app/accessibility.html
+URL: https://mc-digital.co.il/accessibility.html
 
 ביתהצהרת נגישות
 
@@ -2380,14 +2380,14 @@ URL: https://mc-digital-iota.vercel.app/accessibility.html
 ---
 
 ## מדיניות פרטיות | MC Digital
-URL: https://mc-digital-iota.vercel.app/privacy-policy.html
+URL: https://mc-digital.co.il/privacy-policy.html
 
 ביתמדיניות פרטיות
 
 # מדיניות פרטיות
 איזה מידע אנחנו אוספים באתר הזה, לשם מה, ומה הזכויות שלכם. בשקיפות מלאה.
 ⚠️ הבהרה חשובה: מסמך זה נועד לספק מידע ברור ואמין, אך אינו מהווה ייעוץ משפטי. מומלץ לבעל העסק להעביר את המסמך לבדיקת עורך/ת דין המתמחה בדיני פרטיות טרם הסתמכות מלאה עליו, ובוודאי לפני שינויים מהותיים באיסוף המידע באתר. עדכון אחרון: —.
-מדיניות פרטיות זו ("המדיניות") חלה על השימוש באתר MC Digital בכתובת mc-digital-iota.vercel.app ("האתר"), המופעל על ידי מאור כהן, [שם העוסק המלא], מספר עוסק מורשה/ח״פ [מספר עוסק מורשה / ח״פ] ("אנחנו", "MC Digital"). האתר הוא אתר תדמית/שיווק לסטודיו דיגיטלי, ואינו מוכר מוצרים או שירותים ישירות דרך תשלום מקוון — הוא משמש בעיקר להצגת השירותים וליצירת קשר עם לקוחות פוטנציאליים.
+מדיניות פרטיות זו ("המדיניות") חלה על השימוש באתר MC Digital בכתובת mc-digital.co.il ("האתר"), המופעל על ידי מאור כהן, [שם העוסק המלא], מספר עוסק מורשה/ח״פ [מספר עוסק מורשה / ח״פ] ("אנחנו", "MC Digital"). האתר הוא אתר תדמית/שיווק לסטודיו דיגיטלי, ואינו מוכר מוצרים או שירותים ישירות דרך תשלום מקוון — הוא משמש בעיקר להצגת השירותים וליצירת קשר עם לקוחות פוטנציאליים.
 המדיניות נכתבה בהתאם לעקרונות חוק הגנת הפרטיות, התשמ״א-1981, לרבות התיקונים לו ("תיקון 13", שנכנס לתוקף באוגוסט 2025), ובהשראת עקרונות דומים במשפט האירופי (GDPR) עבור גולשים מחוץ לישראל. המדיניות מנוסחת בלשון זכר מטעמי נוחות בלבד, והיא פונה לכל המגדרים באופן שווה.
 
 ## 1. אילו נתונים אנחנו אוספים
@@ -2463,14 +2463,14 @@ URL: https://mc-digital-iota.vercel.app/privacy-policy.html
 ---
 
 ## תקנון ותנאי שימוש | MC Digital
-URL: https://mc-digital-iota.vercel.app/terms.html
+URL: https://mc-digital.co.il/terms.html
 
 ביתתקנון
 
 # תקנון ותנאי שימוש
 התנאים המשפטיים לשימוש באתר MC Digital. קריאה מהנה, ניסוח ברור.
 ⚠️ הבהרה חשובה: מסמך זה נועד לספק מסגרת תנאים ברורה ואמינה, אך אינו מהווה ייעוץ משפטי. מומלץ לבעל העסק להעביר את המסמך לבדיקת עורך/ת דין, במיוחד לפני שינויים בהיקף הפעילות העסקית. עדכון אחרון: —.
-תקנון זה ("התקנון") מסדיר את תנאי השימוש באתר MC Digital בכתובת mc-digital-iota.vercel.app ("האתר"), המופעל על ידי מאור כהן, [שם העוסק המלא], מספר עוסק מורשה/ח״פ [מספר עוסק מורשה / ח״פ] ("אנחנו", "החברה", "MC Digital"). הגלישה והשימוש באתר מהווים הסכמה לתנאים המפורטים להלן. אם אינכם מסכימים לתנאי מהתנאים — נא להימנע מהמשך השימוש באתר.
+תקנון זה ("התקנון") מסדיר את תנאי השימוש באתר MC Digital בכתובת mc-digital.co.il ("האתר"), המופעל על ידי מאור כהן, [שם העוסק המלא], מספר עוסק מורשה/ח״פ [מספר עוסק מורשה / ח״פ] ("אנחנו", "החברה", "MC Digital"). הגלישה והשימוש באתר מהווים הסכמה לתנאים המפורטים להלן. אם אינכם מסכימים לתנאי מהתנאים — נא להימנע מהמשך השימוש באתר.
 
 ## 1. מהות האתר
 האתר הוא אתר תדמית ושיווק לסטודיו דיגיטלי (עוסק מורשה/פרילנסר) המציג שירותי בניית אתרים, פיתוח אפליקציות, חנויות אונליין, קמפיינים ממומנים ואוטומציות AI. האתר אינו חנות מקוונת ואינו מאפשר רכישה או תשלום ישיר דרכו. פנייה דרך טופס יצירת הקשר או וואטסאפ מהווה בקשה לקבלת מידע/הצעת מחיר בלבד, ואינה מהווה הזמנת שירות מחייבת.
@@ -2516,7 +2516,7 @@ URL: https://mc-digital-iota.vercel.app/terms.html
 ---
 
 ## ספר ברכות דיגיטלי לבר מצווה — ברכות וידאו מכל האורחים | MC Digital
-URL: https://mc-digital-iota.vercel.app/sefer-brachot-digitali.html
+URL: https://mc-digital.co.il/sefer-brachot-digitali.html
 
 ביתספר ברכות דיגיטלי
 מוצר של MC Digital · לבר ובת מצווה
@@ -2668,7 +2668,7 @@ URL: https://mc-digital-iota.vercel.app/sefer-brachot-digitali.html
 ---
 
 ## בוט תורים למספרה בוואטסאפ — יומן ותזכורות | MC Digital
-URL: https://mc-digital-iota.vercel.app/bot-torim-lemisparot.html
+URL: https://mc-digital.co.il/bot-torim-lemisparot.html
 
 ביתבוט תורים למספרות
 מוצר של MC Digital · למספרות ולספרים
@@ -2839,7 +2839,7 @@ URL: https://mc-digital-iota.vercel.app/bot-torim-lemisparot.html
 ---
 
 ## אפליקציה לניהול העסק — DigitalSuit | MC Digital
-URL: https://mc-digital-iota.vercel.app/maarechet-nihul-suita.html
+URL: https://mc-digital.co.il/maarechet-nihul-suita.html
 
 ביתDigitalSuit
 למעצבי שיער, מרפאות, קוסמטיקה, מאפרות וסוויטות
@@ -2996,7 +2996,7 @@ URL: https://mc-digital-iota.vercel.app/maarechet-nihul-suita.html
 ---
 
 ## חבילות בניית אתר ומחירים 2026 | MC Digital
-URL: https://mc-digital-iota.vercel.app/chavilot-bniyat-atar.html
+URL: https://mc-digital.co.il/chavilot-bniyat-atar.html
 
 ביתחבילות ומחירים
 
@@ -3103,7 +3103,7 @@ URL: https://mc-digital-iota.vercel.app/chavilot-bniyat-atar.html
 ---
 
 ## קידום אורגני לעסקים בגוגל ובמנועי AI | MC Digital
-URL: https://mc-digital-iota.vercel.app/kidum-organi-ai.html
+URL: https://mc-digital.co.il/kidum-organi-ai.html
 
 ביתקידום אורגני ו-AI
 
@@ -3161,7 +3161,7 @@ SEO הוא קידום בתוצאות החיפוש הרגילות של גוגל. 
 ---
 
 ## הנגשת אתרים לעסקים לפי תקן 5568 | MC Digital
-URL: https://mc-digital-iota.vercel.app/hangashat-atarim.html
+URL: https://mc-digital.co.il/hangashat-atarim.html
 
 ביתהנגשת אתרים
 
@@ -3213,7 +3213,7 @@ URL: https://mc-digital-iota.vercel.app/hangashat-atarim.html
 ---
 
 ## צ'אטבוט AI לאתר ומערכת זימון תורים | MC Digital
-URL: https://mc-digital-iota.vercel.app/chatbot-ai-vezimun-torim.html
+URL: https://mc-digital.co.il/chatbot-ai-vezimun-torim.html
 
 ביתצ'אטבוט AI וזימון תורים
 
@@ -3267,7 +3267,7 @@ URL: https://mc-digital-iota.vercel.app/chatbot-ai-vezimun-torim.html
 ---
 
 ## אפליקציה או אתר לעסק? מדריך החלטה כולל PWA | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/aplikatzia-o-atar-le-esek.html
+URL: https://mc-digital.co.il/blog/aplikatzia-o-atar-le-esek.html
 
 ביתפיתוח אפליקציותאפליקציה או אתר לעסק
 
@@ -3380,7 +3380,7 @@ PWA (Progressive Web App) היא אתר שמתנהג כמו אפליקציה: א
 ---
 
 ## אפליקציה לסידור משמרות לעסק קטן: מדריך 2026 | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/aplikatzia-sidur-mishmarot-le-esek.html
+URL: https://mc-digital.co.il/blog/aplikatzia-sidur-mishmarot-le-esek.html
 
 ביתפיתוח אפליקציותאפליקציה לסידור משמרות
 
@@ -3495,7 +3495,7 @@ API לחיבור למערכות אחרות | | ✓ |
 ---
 
 ## העלאת אפליקציה ל-Google Play ול-App Store | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/haalaat-aplikatzia-google-play-app-store.html
+URL: https://mc-digital.co.il/blog/haalaat-aplikatzia-google-play-app-store.html
 
 ביתפיתוח אפליקציותהעלאת אפליקציה לחנויות
 
@@ -3626,7 +3626,7 @@ Google Play זולה יותר לפתיחה אבל מחייבת חשבונות א
 ---
 
 ## Zapier, Make או n8n: איזה כלי אוטומציה לעסק? | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/zapier-make-n8n-automatzia-le-esek-katan.html
+URL: https://mc-digital.co.il/blog/zapier-make-n8n-automatzia-le-esek-katan.html
 
 ביתאוטומציה ובוטים לעסקיםZapier, Make או n8n
 
@@ -3735,7 +3735,7 @@ Zapier הוא הפשוט ביותר להקמה ומחייב לפי משימות 
 ---
 
 ## דוגמאות לאוטומציה לעסק קטן: 8 תהליכים | MC Digital
-URL: https://mc-digital-iota.vercel.app/blog/dugmaot-automatzia-le-esek-katan.html
+URL: https://mc-digital.co.il/blog/dugmaot-automatzia-le-esek-katan.html
 
 ביתאוטומציה ובוטים לעסקיםדוגמאות לאוטומציה לעסק קטן
 
