@@ -15,7 +15,7 @@
 
 **5. באקלינקים:** אין שינוי. כל הפריטים הפתוחים ב-backlinks.md דורשים חשבון אישי של מאור.
 
-**6. דיפלוי:** ראו את סעיף הדיפלוי בהמשך הרשומה.
+**6. דיפלוי:** commit 70ce81f נדחף ל-main. ב-check-runs של GitHub, הריצות build/deploy/report-build-status של GitHub Pages הסתיימו ב-success (דיפלוי github-pages נוצר ב-07:13 UTC). curl ל-mcmaorcohen851.github.io ול-mc-digital.co.il נחסם בפרוקסי של סביבת ההרצה (403 connect_rejected), ולכן HTTP 200 לא אומת באף אחד מהם. על ה-commit, וגם על commit המעבר לדומיין (252bb6b), אין status או deployment של Vercel, כלומר Vercel כנראה עדיין לא מחובר לריפו. **IndexNow לא נשלח**, כי שולחים רק אחרי אימות 200 ב-mc-digital.co.il. כדי שהריצות יוכלו לאמת ולשלוח, צריך להוסיף את mc-digital.co.il, את mcmaorcohen851.github.io ואת api.indexnow.org ל-Allowed domains בהגדרות ה-Network access של סביבת הענן.
 
 ## 2026-12-27 (ראשון) — קלאסטר חדש לפילר האוטומציה: 8 דוגמאות לאוטומציה לעסק קטן
 `git status` נקי בתחילת הריצה. scripts/service-account.json לא קיים, ולכן **GSC sync pending**.
