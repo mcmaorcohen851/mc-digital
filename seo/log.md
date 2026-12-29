@@ -1,5 +1,22 @@
 # MC Digital — יומן SEO (מנוהל ע"י הסוכן mc-digital-seo)
 
+## 2026-12-29 (שלישי) — קלאסטר חמישי לפילר האפליקציות: קידום אפליקציה בחנויות (ASO)
+`git status` נקי בתחילת הריצה. נכס לינקבילי אחרון: negishut-generator (2026-12-06), לפני פחות מ-4 שבועות, ולכן הריצה הזו היא קלאסטר ולא נכס. scripts/service-account.json לא קיים (**GSC sync pending**).
+
+**1. אודיט טכני (סקריפט Python, לפני ואחרי):** 46 עמודי HTML (בלי dashboard וקובץ האימות של גוגל). כל JSON-LD עובר JSON.parse (חוץ מ-schema-generator.html, false positive ידוע), H1 יחיד בכל עמוד, analytics.js בכל העמודים, 0 קישורים פנימיים שבורים, אין github.io או mc-digital-iota ב-head, ב-sitemaps וב-llms.txt, sitemap.xml זהה ל-sitemap-mc.xml. בעמוד החדש: FAQ גלוי זהה ל-FAQPage (6 מול 6, כולל טקסט). סיומות שורה: כל קובץ נשמר בסיומת שהייתה לו (קובצי HTML/XML/MD ב-LF, llms-full.txt ב-CRLF). העמוד החדש נכתב ב-LF כמו כל שאר הבלוג.
+
+**2. תוכן חדש:** `blog/aso-kidum-aplikatzia-bechanuyot.html` — "קידום אפליקציה בחנויות: מדריך ASO לבעל עסק". כ-1,900 מילים ב-main (כולל FAQ וכרטיסים). title באורך 53 תווים, description באורך 141. מבנה GEO: תיבת "בקצרה", תשובה ישירה מודגשת מתחת לכל H2 (11 כותרות H2), טבלת השוואה App Store מול Google Play (8 שדות), טבלת "מה אסור" (5 טעויות), תהליך בחירת מילות מפתח ב-4 שלבים, כללים לשדה 100 התווים, צילומי מסך ואייקון, דירוגים מותרים, ציר זמן לשיפור, מתי ASO לא רלוונטי (PWA), ו-6 שאלות FAQ. **עובדות שאומתו היום:** עמוד Product Page באתר המפתחים של Apple (נקרא ישירות): שם וכותרת משנה עד 30 תווים, מילות מפתח 100, Promotional Text עד 170 ולא משפיע על החיפוש, עד 10 צילומי מסך, עד 3 סרטוני App Preview של עד 30 שניות, SKStoreReviewController עד 3 פעמים ב-365 יום, דירוגים משפיעים על החיפוש ומחושבים לכל מדינה. Google Play (support.google.com חסום בסביבה, ולכן אומת דרך תקצירי חיפוש של עמודי מרכז העזרה): כותרת 30, תיאור קצר 80 (בלי אימוג'ים ותווים מיוחדים), תיאור מלא 4,000, איסור על טקסט של דירוג/מחיר/מבצע בשם ובאייקון, ואיסור על ציטוטים אנונימיים. אין סטטיסטיקות, אין הבטחות דירוג, ואין מקרי לקוח. JSON-LD: BlogPosting (author=#person, publisher=#business, isPartOf=app-development.html) + FAQPage + BreadcrumbList.
+
+**3. קישוריות פנימית:**
+- מהמאמר החדש: לפילר app-development.html 4 פעמים (פירור לחם, פתיח, סעיף "איך זה עובד אצלנו", כפתור CTA), לאחים haalaat-aplikatzia (פתיח + כרטיס), pituach-aplikatzia-le-esek-katan-mechir, aplikatzia-sidur-mishmarot ו-aplikatzia-o-atar-le-esek, ול-kidum-organi-ai.html.
+- אל המאמר החדש: כרטיס בסקשן "מדריכים" של הפילר + קישור בגוף הפילר (בשלב ההשקה, עוגן: "מדריך ASO לבעלי עסקים"), כרטיס ב-blog/index.html + ListItem מספר 21 ב-ItemList, קישור בגוף מאמר ההעלאה לחנויות (עוגן: "מדריך לקידום אפליקציה בחנויות"), וקישור פוטר "קידום בחנויות (ASO)" ב-46 עמודים (בסקריפט, אחרי "העלאה לחנויות"). העוגנים שונים בכל מקום.
+
+**4. קבצים:** sitemap.xml + sitemap-mc.xml (URL חדש, priority 0.7, lastmod 2026-12-29 גם ל-app-development, ל-blog/index ולמאמר ההעלאה), llms.txt (שורה חדשה עם סיכום), llms-full.txt נבנה מחדש (46 עמודים), keywords.md (✅, ה-ASO הוצא מהתור, ונוסף פריט חדש: בקשת דירוג באפליקציה).
+
+**5. באקלינקים:** אין שינוי. כל הפריטים הפתוחים ב-backlinks.md דורשים חשבון אישי של מאור.
+
+**6. דיפלוי:** ראו את סעיף הדיפלוי בהמשך הרשומה.
+
 ## 2026-12-27 (ראשון) — קלאסטר חדש לפילר האוטומציה: 8 דוגמאות לאוטומציה לעסק קטן
 `git status` נקי בתחילת הריצה. scripts/service-account.json לא קיים, ולכן **GSC sync pending**.
 
