@@ -170,3 +170,12 @@
 | (טכני, כל האתר) | 21 עמודים עם FAQ | FAQPage JSON-LD זהה עכשיו לטקסט הגלוי בכל עמוד; 4 עמודים עם FAQPage בלי FAQ גלוי קיבלו סקשן גלוי; 4 עמודי שירות קיבלו FAQPage |
 
 **לריצת החמישי הבאה:** מועמדים לשדרוג GEO: wordpress-o-atar-bekod, seo-mekomi-taut-nefotzot, lama-atar-lo-mofia-google (לבדוק תיבת "בקצרה" וטבלה). להריץ שוב את בדיקת ה-FAQ (גלוי = JSON-LD) אחרי כל עריכה.
+
+## 2026-12-31 — ריצת אופטימיזציה (חמישי): שדרוג GEO לאבחון אינדוקס ול-SEO מקומי
+| מילת מפתח | יעד באתר | מה שופר |
+|---|---|---|
+| למה האתר שלי לא מופיע בגוגל | [blog/lama-atar-lo-mofia-google.html](../blog/lama-atar-lo-mofia-google.html) | title קוצר ל-52 תווים (היה 66), description חדש (138), טבלת אבחון ל-9 סיבות (סימן / סיבה / איפה בודקים / תיקון), תשובה ישירה מתחת ל-5 כותרות H2, 2 שאלות FAQ חדשות (אינדוקס מול דירוג, Bing ומנועי AI) |
+| SEO מקומי לעסק | [blog/seo-mekomi-taut-nefotzot.html](../blog/seo-mekomi-taut-nefotzot.html) | description עם מילת המפתח בהתחלה (134), טבלת 7 הטעויות (איך מזהים / תיקון / סוג מאמץ), **תיקון דיוק במדיניות הביקורות** (בקשה לכל הלקוחות, בלי סינון), 2 שאלות FAQ חדשות (עמוד לכל עיר, פרופיל מול אתר), קישור לדוגמאות האוטומציה |
+| וורדפרס או אתר בקוד | [blog/wordpress-o-atar-bekod.html](../blog/wordpress-o-atar-bekod.html) | description קוצר ל-144 תווים (היה 156) |
+
+**לריצת החמישי הבאה:** מועמדים לשדרוג GEO: kidum-atar-atzmi-mul-miktzoi, atar-tadmit-mahir, daf-nechita-le-esek-katan-mechir (לבדוק title מעל 60 תווים, תשובה ישירה מתחת ל-H2 וטבלה). wordpress-o-atar-bekod: להוסיף תשובה ישירה מודגשת מתחת ל-H2 (כרגע שודרג רק ה-description).
