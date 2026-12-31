@@ -16,6 +16,8 @@
 
 **5. באקלינקים:** אין שינוי. כל הפריטים הפתוחים ב-backlinks.md דורשים חשבון אישי של מאור.
 
+**6. דיפלוי:** commit 22791a9 נדחף ל-main. ב-check-runs של GitHub, הריצות build/deploy/report-build-status של GitHub Pages הסתיימו ב-success. curl ל-mcmaorcohen851.github.io ול-mc-digital.co.il נחסם שוב בפרוקסי של סביבת ההרצה (403 connect_rejected), ולכן HTTP 200 לא אומת. על ה-commit אין status או check של Vercel (זו הריצה השלישית ברצף מאז המעבר לדומיין). **IndexNow לא נשלח**, כי שולחים רק אחרי אימות 200 ב-mc-digital.co.il. עדיין צריך להוסיף את mc-digital.co.il, את mcmaorcohen851.github.io ואת api.indexnow.org ל-Allowed domains של סביבת הענן.
+
 
 ## 2026-12-29 (שלישי) — קלאסטר חמישי לפילר האפליקציות: קידום אפליקציה בחנויות (ASO)
 `git status` נקי בתחילת הריצה. נכס לינקבילי אחרון: negishut-generator (2026-12-06), לפני פחות מ-4 שבועות, ולכן הריצה הזו היא קלאסטר ולא נכס. scripts/service-account.json לא קיים (**GSC sync pending**).
